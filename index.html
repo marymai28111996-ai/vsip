@@ -1,0 +1,2330 @@
+<!DOCTYPE html><html lang="vi" class="scroll-smooth"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="color-scheme" content="light only">
+  <title>30 năm, VSIP kiến tạo hệ sinh thái đô thị công nghiệp xanh, thông minh</title>
+  <meta name="description" content="Năm 1996, Liên doanh khu công nghiệp Việt Nam - Singapore (VSIP) ra đời từ ý tưởng, chỉ đạo của Chính phủ hai nước. Sau 30 năm hợp tác phát triển, mô hình khu công nghiệp VSIP đã được nhân rộng ra 19 tỉnh, thành phố, với 31 dự án, thu hút hơn 32 tỷ USD vốn đầu tư.">
+  <meta property="og:title" content="30 năm, VSIP kiến tạo hệ sinh thái đô thị công nghiệp xanh, thông minh">
+  <meta property="og:description" content="Năm 1996, Liên doanh khu công nghiệp Việt Nam - Singapore (VSIP) ra đời từ ý tưởng, chỉ đạo của Chính phủ hai nước. Sau 30 năm hợp tác phát triển, mô hình khu công nghiệp VSIP đã được nhân rộng ra 19 tỉnh, thành phố, với 31 dự án, thu hút hơn 32 tỷ USD vốn đầu tư.">
+  <meta property="og:type" content="website">
+
+  <!-- Google Fonts: Plus Jakarta Sans, Be Vietnam Pro & Lora -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@800;900&amp;family=Lora:ital,wght@0,400;0,500;0,600;1,400;1,500;1,600&amp;family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet">
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['"Plus Jakarta Sans"', 'system-ui', 'sans-serif'],
+            display: ['"Be Vietnam Pro"', '"Plus Jakarta Sans"', 'system-ui', 'sans-serif'],
+            serif: ['"Lora"', 'Georgia', 'serif'],
+          },
+          colors: {
+            alabaster: '#F8FAFC',
+            icemint: '#ECFDF5',
+            iceblue: '#EFF6FF',
+            emeraldEco: '#059669',
+            cobaltTech: '#0369A1',
+            amberSolar: '#D97706',
+            slateDeep: '#0F172A',
+          }
+        }
+      }
+    };
+  </script>
+
+  <!-- GSAP & ScrollTrigger CDN -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+
+  <!-- Lucide Icons CDN -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+
+  <!-- iframeResizer for CMS Embedding -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/iframe-resizer/4.3.9/iframeResizer.contentWindow.min.js"></script>
+
+  <style>
+    /* Force Light Mode against CMS dark mode scripts */
+    :root, html, body {
+      color-scheme: light only !important;
+      background-color: #F8FAFC !important;
+      color: #0F172A !important;
+      font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
+      overflow-x: clip;
+    }
+
+    /* Architectural Blueprint Grid Background */
+    .blueprint-grid {
+      background-color: #F8FAFC;
+      background-image:
+        linear-gradient(to right, rgba(3, 105, 161, 0.055) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(3, 105, 161, 0.055) 1px, transparent 1px),
+        linear-gradient(to right, rgba(5, 150, 105, 0.025) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(5, 150, 105, 0.025) 1px, transparent 1px);
+      background-size: 80px 80px, 80px 80px, 20px 20px, 20px 20px;
+    }
+
+    /* Oversized Kinetic Watermark Stroke Text */
+    .watermark-stroke {
+      -webkit-text-stroke: 1.5px rgba(3, 105, 161, 0.14);
+      color: transparent;
+      user-select: none;
+      pointer-events: none;
+      font-weight: 800;
+      line-height: 0.9;
+      white-space: nowrap;
+    }
+    .watermark-stroke-emerald {
+      -webkit-text-stroke: 1.5px rgba(5, 150, 105, 0.15);
+      color: transparent;
+      user-select: none;
+      pointer-events: none;
+      font-weight: 800;
+      line-height: 0.9;
+      white-space: nowrap;
+    }
+    .watermark-stroke-amber {
+      -webkit-text-stroke: 2px rgba(217, 119, 6, 0.22);
+      color: transparent;
+      user-select: none;
+      pointer-events: none;
+      font-weight: 800;
+      line-height: 0.9;
+      white-space: nowrap;
+    }
+
+    /* Glassmorphism Light */
+    .glass-light {
+      background: rgba(255, 255, 255, 0.84);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+    }
+
+    /* Orbital Slow Spin */
+    @keyframes spin-slow {
+      from { transform: rotate(0deg); }
+      to { transform: rotate(360deg); }
+    }
+    @keyframes spin-reverse-slow {
+      from { transform: rotate(360deg); }
+      to { transform: rotate(0deg); }
+    }
+    .orbit-cw {
+      transform-box: fill-box;
+      transform-origin: center;
+      animation: spin-slow 46s linear infinite;
+    }
+    .orbit-ccw {
+      transform-box: fill-box;
+      transform-origin: center;
+      animation: spin-reverse-slow 34s linear infinite;
+    }
+
+    /* Map Pulse Ring */
+    @keyframes map-pulse {
+      0% { transform: scale(0.8); opacity: 0.9; }
+      70% { transform: scale(2.4); opacity: 0; }
+      100% { transform: scale(2.4); opacity: 0; }
+    }
+    .map-pin-pulse {
+      transform-box: fill-box;
+      transform-origin: center;
+      animation: map-pulse 2s cubic-bezier(0.24, 0, 0.38, 1) infinite;
+    }
+
+    /* Quote highlight words */
+    .reveal-word {
+      color: #94A3B8;
+      transition: color 0.3s ease;
+    }
+    .reveal-word.is-lit {
+      color: #0F172A;
+    }
+
+    /* Active Project Card */
+    .project-card {
+      transition: border-color 0.35s ease, box-shadow 0.35s ease, transform 0.35s ease;
+    }
+    .project-card.is-active {
+      border-color: #059669;
+      box-shadow: 0 20px 45px -15px rgba(5, 150, 105, 0.18), 0 0 0 1px rgba(5, 150, 105, 0.25);
+    }
+
+    /* Elevated FDI Chart Columns */
+    .fdi-col-bar {
+      background: linear-gradient(180deg, #0EA5E9 0%, #0369A1 52%, #0C4A6E 100%);
+      box-shadow: inset 0 1.5px 0 rgba(255, 255, 255, 0.55), 0 10px 22px -8px rgba(3, 105, 161, 0.34);
+      transition: transform 0.3s ease, filter 0.3s ease, box-shadow 0.3s ease, background 0.35s ease;
+    }
+    .fdi-col-btn:hover .fdi-col-bar {
+      filter: brightness(1.08);
+      box-shadow: inset 0 1.5px 0 rgba(255, 255, 255, 0.7), 0 14px 28px -8px rgba(3, 105, 161, 0.45);
+    }
+    .fdi-col-btn.is-col-active .fdi-col-bar {
+      background: linear-gradient(180deg, #34D399 0%, #059669 48%, #0369A1 100%);
+      box-shadow: inset 0 1.5px 0 rgba(255, 255, 255, 0.7), 0 16px 32px -8px rgba(5, 150, 105, 0.48);
+    }
+    .fdi-col-btn.is-col-active .fdi-col-val {
+      background: linear-gradient(135deg, #059669 0%, #0369A1 100%);
+      color: #FFFFFF;
+      border-color: transparent;
+      box-shadow: 0 6px 14px -4px rgba(5, 150, 105, 0.38);
+    }
+    .fdi-col-btn.is-col-active .fdi-col-dot {
+      opacity: 1;
+      transform: scale(1);
+    }
+
+    /* Tabular Numbers */
+    .tabular-nums {
+      font-variant-numeric: tabular-nums;
+    }
+
+    /* Clip-path scroll reveal for photo frames */
+    .clip-reveal {
+      clip-path: inset(0 0 0 0 round 1.5rem);
+      opacity: 1;
+      transition: clip-path 0.9s cubic-bezier(0.22, 1, 0.36, 1), opacity 0.8s ease;
+    }
+    .clip-reveal.is-revealed {
+      clip-path: inset(0 0 0 0 round 1.5rem);
+      opacity: 1;
+    }
+
+    /* Bento Icon Continuous Animations */
+    @keyframes bento-float {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(-5px); }
+    }
+    @keyframes bento-pulse-scale {
+      0%, 100% { transform: scale(1); }
+      50% { transform: scale(1.14); }
+    }
+    @keyframes bento-trend {
+      0%, 100% { transform: translate(0px, 0px); }
+      50% { transform: translate(3px, -3px); }
+    }
+    .bento-anim-float { animation: bento-float 2.8s ease-in-out infinite; }
+    .bento-anim-pulse { animation: bento-pulse-scale 2.4s ease-in-out infinite; }
+    .bento-anim-spin  { animation: spin-slow 12s linear infinite; }
+    .bento-anim-trend { animation: bento-trend 2.2s ease-in-out infinite; }
+
+    /* Hero Dual Counter-Scrolling Marquee */
+    @keyframes marquee-rtl {
+      0% { transform: translateX(0%); }
+      100% { transform: translateX(-50%); }
+    }
+    @keyframes marquee-ltr {
+      0% { transform: translateX(-50%); }
+      100% { transform: translateX(0%); }
+    }
+    .marquee-track-rtl {
+      display: flex;
+      width: max-content;
+      animation: marquee-rtl 80s linear infinite;
+    }
+    .marquee-track-ltr {
+      display: flex;
+      width: max-content;
+      animation: marquee-ltr 80s linear infinite;
+    }
+    .marquee-mask {
+      -webkit-mask-image: linear-gradient(to right, transparent 0%, black 8%, black 92%, transparent 100%);
+      mask-image: linear-gradient(to right, transparent 0%, black 8%, black 92%, transparent 100%);
+    }
+  </style>
+</head>
+<body class="blueprint-grid text-slateDeep antialiased selection:bg-emerald-100 selection:text-emerald-900 relative">
+
+  <main id="emag-root" class="relative w-full">
+
+    <!-- =================================================================== -->
+    <!-- PHÂN ĐOẠN 1: HERO COVER (16:10 Desktop, Layered Marquee + 30 năm)    -->
+    <!-- =================================================================== -->
+    <section id="sec-hero" class="relative md:aspect-[16/10] w-full md:max-h-[860px] flex flex-col justify-center overflow-x-clip py-8 md:py-10">
+
+      <!-- Upper Half: 2 Counter-Scrolling 16:9 Marquee Rows + Centered "30 năm" Emblem -->
+      <div class="relative w-full overflow-hidden py-3 sm:py-5 marquee-mask">
+        <div class="flex flex-col gap-3.5 sm:gap-4">
+          <!-- Row 1: Right to Left (5 images x 4 repetitions) -->
+          <div class="marquee-track-rtl gap-4" id="hero-marquee-1">
+            <!-- Set 1 -->
+            <div class="w-[210px] sm:w-[270px] md:w-[340px] shrink-0 aspect-video rounded-xl overflow-hidden border border-white/80 shadow-sm bg-slate-100"><img src="/assets/aistudio/Di_n_m_o_khu_c_ng_nghi_p_VSIP_1_sau_30_n_m__i_v_o_ho_t___ng_1e26f53c.jpg" alt="VSIP 1 sau 30 năm" class="w-full h-full object-cover object-center"></div>
+            <div class="w-[210px] sm:w-[270px] md:w-[340px] shrink-0 aspect-video rounded-xl overflow-hidden border border-white/80 shadow-sm bg-slate-100"><img src="/assets/aistudio/vsip_1_binh_duong_1_fdd19e60.webp" alt="VSIP 1 Bình Dương" class="w-full h-full object-cover object-center"></div>
+            <div class="w-[210px] sm:w-[270px] md:w-[340px] shrink-0 aspect-video rounded-xl overflow-hidden border border-white/80 shadow-sm bg-slate-100"><img src="/assets/aistudio/vsip_2_binh_duong_1_cf7ffb4a.webp" alt="VSIP 2 Bình Dương" class="w-full h-full object-cover object-center"></div>
+            <div class="w-[210px] sm:w-[270px] md:w-[340px] shrink-0 aspect-video rounded-xl overflow-hidden border border-white/80 shadow-sm bg-slate-100"><img src="/assets/aistudio/vsip_3_binh_duong_b73395a5.webp" alt="VSIP 3 Bình Dương" class="w-full h-full object-cover object-center"></div>
+            <div class="w-[210px] sm:w-[270px] md:w-[340px] shrink-0 aspect-video rounded-xl overflow-hidden border border-white/80 shadow-sm bg-slate-100"><img src="/assets/aistudio/vsip_bac_ninh_1_46b6db22.webp" alt="VSIP Bắc Ninh 1" class="w-full h-full object-cover object-center"></div>
+            <!-- Set 2 -->
+            <div class="w-[210px] sm:w-[270px] md:w-[340px] shrink-0 aspect-video rounded-xl overflow-hidden border border-white/80 shadow-sm bg-slate-100"><img src="/assets/aistudio/Di_n_m_o_khu_c_ng_nghi_p_VSIP_1_sau_30_n_m__i_v_o_ho_t___ng_1e26f53c.jpg" alt="VSIP 1 sau 30 năm" class="w-full h-full object-cover object-center"></div>
+            <div class="w-[210px] sm:w-[270px] md:w-[340px] shrink-0 aspect-video rounded-xl overflow-hidden border border-white/80 shadow-sm bg-slate-100"><img src="/assets/aistudio/vsip_1_binh_duong_1_fdd19e60.webp" alt="VSIP 1 Bình Dương" class="w-full h-full object-cover object-center"></div>
+            <div class="w-[210px] sm:w-[270px] md:w-[340px] shrink-0 aspect-video rounded-xl overflow-hidden border border-white/80 shadow-sm bg-slate-100"><img src="/assets/aistudio/vsip_2_binh_duong_1_cf7ffb4a.webp" alt="VSIP 2 Bình Dương" class="w-full h-full object-cover object-center"></div>
+            <div class="w-[210px] sm:w-[270px] md:w-[340px] shrink-0 aspect-video rounded-xl overflow-hidden border border-white/80 shadow-sm bg-slate-100"><img src="/assets/aistudio/vsip_3_binh_duong_b73395a5.webp" alt="VSIP 3 Bình Dương" class="w-full h-full object-cover object-center"></div>
+            <div class="w-[210px] sm:w-[270px] md:w-[340px] shrink-0 aspect-video rounded-xl overflow-hidden border border-white/80 shadow-sm bg-slate-100"><img src="/assets/aistudio/vsip_bac_ninh_1_46b6db22.webp" alt="VSIP Bắc Ninh 1" class="w-full h-full object-cover object-center"></div>
+            <!-- Set 3 -->
+            <div class="w-[210px] sm:w-[270px] md:w-[340px] shrink-0 aspect-video rounded-xl overflow-hidden border border-white/80 shadow-sm bg-slate-100"><img src="/assets/aistudio/Di_n_m_o_khu_c_ng_nghi_p_VSIP_1_sau_30_n_m__i_v_o_ho_t___ng_1e26f53c.jpg" alt="VSIP 1 sau 30 năm" class="w-full h-full object-cover object-center"></div>
+            <div class="w-[210px] sm:w-[270px] md:w-[340px] shrink-0 aspect-video rounded-xl overflow-hidden border border-white/80 shadow-sm bg-slate-100"><img src="/assets/aistudio/vsip_1_binh_duong_1_fdd19e60.webp" alt="VSIP 1 Bình Dương" class="w-full h-full object-cover object-center"></div>
+            <div class="w-[210px] sm:w-[270px] md:w-[340px] shrink-0 aspect-video rounded-xl overflow-hidden border border-white/80 shadow-sm bg-slate-100"><img src="/assets/aistudio/vsip_2_binh_duong_1_cf7ffb4a.webp" alt="VSIP 2 Bình Dương" class="w-full h-full object-cover object-center"></div>
+            <div class="w-[210px] sm:w-[270px] md:w-[340px] shrink-0 aspect-video rounded-xl overflow-hidden border border-white/80 shadow-sm bg-slate-100"><img src="/assets/aistudio/vsip_3_binh_duong_b73395a5.webp" alt="VSIP 3 Bình Dương" class="w-full h-full object-cover object-center"></div>
+            <div class="w-[210px] sm:w-[270px] md:w-[340px] shrink-0 aspect-video rounded-xl overflow-hidden border border-white/80 shadow-sm bg-slate-100"><img src="/assets/aistudio/vsip_bac_ninh_1_46b6db22.webp" alt="VSIP Bắc Ninh 1" class="w-full h-full object-cover object-center"></div>
+            <!-- Set 4 -->
+            <div class="w-[210px] sm:w-[270px] md:w-[340px] shrink-0 aspect-video rounded-xl overflow-hidden border border-white/80 shadow-sm bg-slate-100"><img src="/assets/aistudio/Di_n_m_o_khu_c_ng_nghi_p_VSIP_1_sau_30_n_m__i_v_o_ho_t___ng_1e26f53c.jpg" alt="VSIP 1 sau 30 năm" class="w-full h-full object-cover object-center"></div>
+            <div class="w-[210px] sm:w-[270px] md:w-[340px] shrink-0 aspect-video rounded-xl overflow-hidden border border-white/80 shadow-sm bg-slate-100"><img src="/assets/aistudio/vsip_1_binh_duong_1_fdd19e60.webp" alt="VSIP 1 Bình Dương" class="w-full h-full object-cover object-center"></div>
+            <div class="w-[210px] sm:w-[270px] md:w-[340px] shrink-0 aspect-video rounded-xl overflow-hidden border border-white/80 shadow-sm bg-slate-100"><img src="/assets/aistudio/vsip_2_binh_duong_1_cf7ffb4a.webp" alt="VSIP 2 Bình Dương" class="w-full h-full object-cover object-center"></div>
+            <div class="w-[210px] sm:w-[270px] md:w-[340px] shrink-0 aspect-video rounded-xl overflow-hidden border border-white/80 shadow-sm bg-slate-100"><img src="/assets/aistudio/vsip_3_binh_duong_b73395a5.webp" alt="VSIP 3 Bình Dương" class="w-full h-full object-cover object-center"></div>
+            <div class="w-[210px] sm:w-[270px] md:w-[340px] shrink-0 aspect-video rounded-xl overflow-hidden border border-white/80 shadow-sm bg-slate-100"><img src="/assets/aistudio/vsip_bac_ninh_1_46b6db22.webp" alt="VSIP Bắc Ninh 1" class="w-full h-full object-cover object-center"></div>
+          </div>
+
+          <!-- Row 2: Left to Right (5 different images x 4 repetitions) -->
+          <div class="marquee-track-ltr gap-4" id="hero-marquee-2">
+            <!-- Set 1 -->
+            <div class="w-[210px] sm:w-[270px] md:w-[340px] shrink-0 aspect-video rounded-xl overflow-hidden border border-white/80 shadow-sm bg-slate-100"><img src="/assets/aistudio/Khu_c_ng_nghi_p_VSIP_3_ph_t_tri_n_theo_h__ng_xanh__th_ng_minh_568d3b7c.jpg" alt="VSIP 3 xanh thông minh" class="w-full h-full object-cover object-center"></div>
+            <div class="w-[210px] sm:w-[270px] md:w-[340px] shrink-0 aspect-video rounded-xl overflow-hidden border border-white/80 shadow-sm bg-slate-100"><img src="/assets/aistudio/H__th_ng__i_n_n_ng_l__ng_m_t_tr_i_m_i_nh__k_t_h_p_pin_l_u_tr__n_ng_l__ng__BESS__t_i_VSIP_3._32141e24.jpg" alt="Điện mặt trời VSIP" class="w-full h-full object-cover object-center"></div>
+            <div class="w-[210px] sm:w-[270px] md:w-[340px] shrink-0 aspect-video rounded-xl overflow-hidden border border-white/80 shadow-sm bg-slate-100"><img src="/assets/aistudio/M_ng_xanh__m_i_tr__ng_t_i_c_c_khu_c_ng_nghi_p_VSIP_lu_n____c_ch__tr_ng.___nh_ch_p_t_i_VSIP_1__83dd0841.jpg" alt="Mảng xanh VSIP" class="w-full h-full object-cover object-center"></div>
+            <div class="w-[210px] sm:w-[270px] md:w-[340px] shrink-0 aspect-video rounded-xl overflow-hidden border border-white/80 shadow-sm bg-slate-100"><img src="/assets/aistudio/vsip_1_binh_duong_2_8b2a9a9f.webp" alt="VSIP 1 Bình Dương 2" class="w-full h-full object-cover object-center"></div>
+            <div class="w-[210px] sm:w-[270px] md:w-[340px] shrink-0 aspect-video rounded-xl overflow-hidden border border-white/80 shadow-sm bg-slate-100"><img src="/assets/aistudio/vsip_2_binh_duong_2_af0680a7.webp" alt="VSIP 2 Bình Dương 2" class="w-full h-full object-cover object-center"></div>
+            <!-- Set 2 -->
+            <div class="w-[210px] sm:w-[270px] md:w-[340px] shrink-0 aspect-video rounded-xl overflow-hidden border border-white/80 shadow-sm bg-slate-100"><img src="/assets/aistudio/Khu_c_ng_nghi_p_VSIP_3_ph_t_tri_n_theo_h__ng_xanh__th_ng_minh_568d3b7c.jpg" alt="VSIP 3 xanh thông minh" class="w-full h-full object-cover object-center"></div>
+            <div class="w-[210px] sm:w-[270px] md:w-[340px] shrink-0 aspect-video rounded-xl overflow-hidden border border-white/80 shadow-sm bg-slate-100"><img src="/assets/aistudio/H__th_ng__i_n_n_ng_l__ng_m_t_tr_i_m_i_nh__k_t_h_p_pin_l_u_tr__n_ng_l__ng__BESS__t_i_VSIP_3._32141e24.jpg" alt="Điện mặt trời VSIP" class="w-full h-full object-cover object-center"></div>
+            <div class="w-[210px] sm:w-[270px] md:w-[340px] shrink-0 aspect-video rounded-xl overflow-hidden border border-white/80 shadow-sm bg-slate-100"><img src="/assets/aistudio/M_ng_xanh__m_i_tr__ng_t_i_c_c_khu_c_ng_nghi_p_VSIP_lu_n____c_ch__tr_ng.___nh_ch_p_t_i_VSIP_1__83dd0841.jpg" alt="Mảng xanh VSIP" class="w-full h-full object-cover object-center"></div>
+            <div class="w-[210px] sm:w-[270px] md:w-[340px] shrink-0 aspect-video rounded-xl overflow-hidden border border-white/80 shadow-sm bg-slate-100"><img src="/assets/aistudio/vsip_1_binh_duong_2_8b2a9a9f.webp" alt="VSIP 1 Bình Dương 2" class="w-full h-full object-cover object-center"></div>
+            <div class="w-[210px] sm:w-[270px] md:w-[340px] shrink-0 aspect-video rounded-xl overflow-hidden border border-white/80 shadow-sm bg-slate-100"><img src="/assets/aistudio/vsip_2_binh_duong_2_af0680a7.webp" alt="VSIP 2 Bình Dương 2" class="w-full h-full object-cover object-center"></div>
+            <!-- Set 3 -->
+            <div class="w-[210px] sm:w-[270px] md:w-[340px] shrink-0 aspect-video rounded-xl overflow-hidden border border-white/80 shadow-sm bg-slate-100"><img src="/assets/aistudio/Khu_c_ng_nghi_p_VSIP_3_ph_t_tri_n_theo_h__ng_xanh__th_ng_minh_568d3b7c.jpg" alt="VSIP 3 xanh thông minh" class="w-full h-full object-cover object-center"></div>
+            <div class="w-[210px] sm:w-[270px] md:w-[340px] shrink-0 aspect-video rounded-xl overflow-hidden border border-white/80 shadow-sm bg-slate-100"><img src="/assets/aistudio/H__th_ng__i_n_n_ng_l__ng_m_t_tr_i_m_i_nh__k_t_h_p_pin_l_u_tr__n_ng_l__ng__BESS__t_i_VSIP_3._32141e24.jpg" alt="Điện mặt trời VSIP" class="w-full h-full object-cover object-center"></div>
+            <div class="w-[210px] sm:w-[270px] md:w-[340px] shrink-0 aspect-video rounded-xl overflow-hidden border border-white/80 shadow-sm bg-slate-100"><img src="/assets/aistudio/M_ng_xanh__m_i_tr__ng_t_i_c_c_khu_c_ng_nghi_p_VSIP_lu_n____c_ch__tr_ng.___nh_ch_p_t_i_VSIP_1__83dd0841.jpg" alt="Mảng xanh VSIP" class="w-full h-full object-cover object-center"></div>
+            <div class="w-[210px] sm:w-[270px] md:w-[340px] shrink-0 aspect-video rounded-xl overflow-hidden border border-white/80 shadow-sm bg-slate-100"><img src="/assets/aistudio/vsip_1_binh_duong_2_8b2a9a9f.webp" alt="VSIP 1 Bình Dương 2" class="w-full h-full object-cover object-center"></div>
+            <div class="w-[210px] sm:w-[270px] md:w-[340px] shrink-0 aspect-video rounded-xl overflow-hidden border border-white/80 shadow-sm bg-slate-100"><img src="/assets/aistudio/vsip_2_binh_duong_2_af0680a7.webp" alt="VSIP 2 Bình Dương 2" class="w-full h-full object-cover object-center"></div>
+            <!-- Set 4 -->
+            <div class="w-[210px] sm:w-[270px] md:w-[340px] shrink-0 aspect-video rounded-xl overflow-hidden border border-white/80 shadow-sm bg-slate-100"><img src="/assets/aistudio/Khu_c_ng_nghi_p_VSIP_3_ph_t_tri_n_theo_h__ng_xanh__th_ng_minh_568d3b7c.jpg" alt="VSIP 3 xanh thông minh" class="w-full h-full object-cover object-center"></div>
+            <div class="w-[210px] sm:w-[270px] md:w-[340px] shrink-0 aspect-video rounded-xl overflow-hidden border border-white/80 shadow-sm bg-slate-100"><img src="/assets/aistudio/H__th_ng__i_n_n_ng_l__ng_m_t_tr_i_m_i_nh__k_t_h_p_pin_l_u_tr__n_ng_l__ng__BESS__t_i_VSIP_3._32141e24.jpg" alt="Điện mặt trời VSIP" class="w-full h-full object-cover object-center"></div>
+            <div class="w-[210px] sm:w-[270px] md:w-[340px] shrink-0 aspect-video rounded-xl overflow-hidden border border-white/80 shadow-sm bg-slate-100"><img src="/assets/aistudio/M_ng_xanh__m_i_tr__ng_t_i_c_c_khu_c_ng_nghi_p_VSIP_lu_n____c_ch__tr_ng.___nh_ch_p_t_i_VSIP_1__83dd0841.jpg" alt="Mảng xanh VSIP" class="w-full h-full object-cover object-center"></div>
+            <div class="w-[210px] sm:w-[270px] md:w-[340px] shrink-0 aspect-video rounded-xl overflow-hidden border border-white/80 shadow-sm bg-slate-100"><img src="/assets/aistudio/vsip_1_binh_duong_2_8b2a9a9f.webp" alt="VSIP 1 Bình Dương 2" class="w-full h-full object-cover object-center"></div>
+            <div class="w-[210px] sm:w-[270px] md:w-[340px] shrink-0 aspect-video rounded-xl overflow-hidden border border-white/80 shadow-sm bg-slate-100"><img src="/assets/aistudio/vsip_2_binh_duong_2_af0680a7.webp" alt="VSIP 2 Bình Dương 2" class="w-full h-full object-cover object-center"></div>
+          </div>
+        </div>
+
+        <!-- Centered Layered SVG "30 năm" Emblem -->
+        
+      <div id="hero-30-wrap" class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 z-20 w-[185px] h-[185px] sm:w-[245px] sm:h-[245px] md:w-[290px] md:h-[290px] rounded-full bg-white/85 backdrop-blur-md shadow-2xl border border-white/80 p-2 flex items-center justify-center">
+          <svg viewBox="0 0 460 460" class="w-full h-full" role="img" aria-label="Biểu tượng 30 năm VSIP">
+            <defs>
+              <linearGradient id="heroBgGrad" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0%" stop-color="#EFF6FF"></stop>
+                <stop offset="55%" stop-color="#ECFDF5"></stop>
+                <stop offset="100%" stop-color="#FEF3C7"></stop>
+              </linearGradient>
+              <linearGradient id="ecoGrad" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0%" stop-color="#0369A1"></stop>
+                <stop offset="55%" stop-color="#059669"></stop>
+                <stop offset="100%" stop-color="#10B981"></stop>
+              </linearGradient>
+              <clipPath id="clip-30">
+                <text x="230" y="274" text-anchor="middle" font-family="&#39;Plus Jakarta Sans&#39;, sans-serif" font-weight="800" font-size="220" letter-spacing="-8">30</text>
+              </clipPath>
+            </defs>
+
+            <circle cx="230" cy="230" r="192" fill="url(#heroBgGrad)" stroke="#CBD5E1" stroke-width="1" stroke-dasharray="4 6"></circle>
+
+            <!-- Slowly Rotating Orbital Rings -->
+            <g class="orbit-cw">
+              <circle cx="230" cy="230" r="214" fill="none" stroke="#0369A1" stroke-opacity="0.32" stroke-width="1.8" stroke-dasharray="10 8"></circle>
+              <circle cx="230" cy="16" r="6" fill="#0369A1"></circle>
+              <circle cx="444" cy="230" r="5" fill="#059669"></circle>
+            </g>
+            <g class="orbit-ccw">
+              <circle cx="230" cy="230" r="176" fill="none" stroke="#059669" stroke-opacity="0.32" stroke-width="1.8" stroke-dasharray="6 10"></circle>
+              <circle cx="54" cy="230" r="5.5" fill="#D97706"></circle>
+              <circle cx="230" cy="406" r="4.5" fill="#0369A1"></circle>
+            </g>
+
+            <!-- Clipped Photo Inside "30" -->
+            <g clip-path="url(#clip-30)">
+              <image href="/assets/aistudio/Di_n_m_o_khu_c_ng_nghi_p_VSIP_1_sau_30_n_m__i_v_o_ho_t___ng_1e26f53c.jpg" x="30" y="64" width="400" height="240" preserveAspectRatio="xMidYMid slice"></image>
+              <rect x="30" y="64" width="400" height="240" fill="url(#ecoGrad)" opacity="0.2"></rect>
+            </g>
+
+            <!-- Architectural Outline around "30" -->
+            <text x="230" y="274" text-anchor="middle" font-family="&#39;Plus Jakarta Sans&#39;, sans-serif" font-weight="800" font-size="220" letter-spacing="-8" fill="none" stroke="#0369A1" stroke-width="2.5">30</text>
+
+            <!-- "năm" Centered Directly Below "30" (enlarged ~28%, Black weight) -->
+            <text x="230" y="340" text-anchor="middle" font-family="&#39;Be Vietnam Pro&#39;, &#39;Plus Jakarta Sans&#39;, sans-serif" font-weight="900" font-size="49" letter-spacing="10" fill="#059669" stroke="#059669" stroke-width="0.6">năm</text>
+          </svg>
+        </div></div>
+
+      <!-- Lower Half: Centered Two-Line Editorial Masthead -->
+      <div class="max-w-6xl mx-auto px-5 sm:px-8 pt-6 sm:pt-8 text-center relative z-10">
+        <h1 class="font-display flex flex-col items-center gap-1.5 sm:gap-2">
+          <!-- Line 1: Heroic VSIP Wordmark (#006BB6) + Architectural Divider + KIẾN TẠO HỆ SINH THÁI -->
+          <span class="inline-flex flex-wrap items-center justify-center gap-x-3.5 sm:gap-x-4 gap-y-1 uppercase leading-[1.45] py-1.5">
+            <span class="relative inline-flex flex-col items-center">
+              <span class="font-black text-4xl sm:text-5xl lg:text-[4rem] tracking-[-0.02em] text-[#006BB6] leading-[1.08] [-webkit-text-stroke:1.2px_#006BB6] drop-shadow-[0_6px_16px_rgba(0,107,182,0.20)]">VSIP</span>
+            </span>
+            <span class="text-xl sm:text-3xl lg:text-[2.25rem] font-black tracking-[0.03em] text-[#0369A1] [-webkit-text-stroke:0.5px_#0369A1] leading-[1.4]">KIẾN TẠO HỆ SINH THÁI</span>
+          </span>
+
+          <!-- Line 2: ĐÔ THỊ CÔNG NGHIỆP XANH, THÔNG MINH with Editorial Flanking Hairlines -->
+          <span class="inline-flex items-center justify-center gap-3 sm:gap-4 w-full">
+            <span class="hidden md:block w-12 h-px bg-gradient-to-r from-transparent to-[#059669]/60 shrink-0" aria-hidden="true"></span>
+            <span class="inline-block text-xl sm:text-3xl lg:text-[2.5rem] font-black uppercase tracking-[0.02em] leading-[1.45] py-1.5 pb-2 bg-gradient-to-r from-[#0369A1] via-[#059669] to-[#D97706] bg-clip-text text-transparent drop-shadow-[0_2px_10px_rgba(5,150,105,0.12)]">
+              ĐÔ THỊ CÔNG NGHIỆP XANH, THÔNG MINH
+            </span>
+            <span class="hidden md:block w-12 h-px bg-gradient-to-l from-transparent to-[#D97706]/60 shrink-0" aria-hidden="true"></span>
+          </span>
+        </h1>
+      </div>
+    </section>
+
+    <!-- =================================================================== -->
+    <!-- SAPO SECTION (Standalone Block Below Hero)                          -->
+    <!-- =================================================================== -->
+    <section id="sec-sapo" class="relative overflow-hidden py-16 md:py-24 border-y border-emeraldEco/25">
+      <!-- Parallax Background Photo (slides up when scrolling down) -->
+      <div class="pointer-events-none absolute -top-[22%] -bottom-[22%] inset-x-0 overflow-hidden" aria-hidden="true">
+        <img id="sapo-parallax-bg" src="public/assets/aistudio/Di_n_m_o_khu_c_ng_nghi_p_VSIP_1_sau_30_n_m__i_v_o_ho_t___ng_1e26f53c.jpg" alt="Toàn cảnh khu công nghiệp VSIP" class="w-full h-full object-cover object-center will-change-transform">
+      </div>
+
+      <!-- Frosted Green Overlay -->
+      <div class="pointer-events-none absolute inset-0 backdrop-blur-[2px]" style="background: linear-gradient(135deg, rgba(4, 120, 87, 0.80) 0%, rgba(5, 150, 105, 0.72) 50%, rgba(3, 105, 161, 0.78) 100%);" aria-hidden="true"></div>
+
+      <!-- White Text on Top -->
+      <div class="max-w-4xl mx-auto px-6 text-center relative z-10">
+        <div class="w-16 h-0.5 bg-white/70 mx-auto mb-6 rounded-full" aria-hidden="true"></div>
+        <p class="text-lg sm:text-xl lg:text-[22px] text-white leading-relaxed font-medium text-pretty drop-shadow-sm">
+          Năm 1996, Liên doanh khu công nghiệp Việt Nam - Singapore (VSIP) ra đời từ ý tưởng, chỉ đạo của Chính phủ hai nước. Sau 30 năm hợp tác phát triển, mô hình khu công nghiệp VSIP đã được nhân rộng ra 19 tỉnh, thành phố, với 31 dự án, thu hút hơn 32 tỷ USD vốn đầu tư.
+        </p>
+        <div class="w-16 h-0.5 bg-white/50 mx-auto mt-6 rounded-full" aria-hidden="true"></div>
+      </div>
+    </section>
+
+    <!-- =================================================================== -->
+    <!-- PHÂN ĐOẠN 2: KHỞI NGUỒN & BENTO GRID SỐ LIỆU                        -->
+    <!-- =================================================================== -->
+    <section id="sec-origin" class="relative py-20 lg:py-28 bg-white/75 border-y border-slate-200/80 overflow-hidden">
+      <!-- Oversized Kinetic Watermark -->
+      
+
+      <div class="watermark-parallax absolute top-6 right-0 text-[180px] lg:text-[260px] watermark-stroke-emerald opacity-55" data-speed="120" aria-hidden="true">
+        1996
+      </div><div class="max-w-7xl mx-auto px-5 sm:px-8 lg:px-14 relative z-10">
+        <!-- Top: Centered Rich Animated Architectural SVG -->
+        <div class="max-w-4xl mx-auto mb-12 lg:mb-14">
+          <div class="rounded-3xl bg-gradient-to-br from-iceblue/90 via-white to-icemint/90 border border-cobaltTech/15 p-4 sm:p-6 shadow-sm">
+            <svg viewBox="0 0 720 250" class="w-full h-auto" role="img" aria-label="Mô hình kiến trúc hệ sinh thái công nghiệp xanh và đô thị thông minh VSIP">
+              <defs>
+                <linearGradient id="bridgeArc" x1="0" y1="0" x2="1" y2="0">
+                  <stop offset="0%" stop-color="#0369A1"></stop>
+                  <stop offset="50%" stop-color="#059669"></stop>
+                  <stop offset="100%" stop-color="#D97706"></stop>
+                </linearGradient>
+                <linearGradient id="skyWash" x1="0" y1="0" x2="0" y2="1">
+                  <stop offset="0%" stop-color="#EFF6FF" stop-opacity="0.7"></stop>
+                  <stop offset="100%" stop-color="#ECFDF5" stop-opacity="0.2"></stop>
+                </linearGradient>
+                <linearGradient id="solarPanel" x1="0" y1="0" x2="1" y2="1">
+                  <stop offset="0%" stop-color="#0284C7"></stop>
+                  <stop offset="100%" stop-color="#0369A1"></stop>
+                </linearGradient>
+                <path id="bridgeFlowPath1" d="M165,162 C255,44 465,44 555,134"></path>
+                <path id="bridgeFlowPath2" d="M555,152 C465,86 255,86 165,178"></path>
+                <path id="transitPath" d="M210,204 L510,204"></path>
+              </defs>
+
+              <!-- Subtle Sky & Blueprint Grid -->
+              <rect x="12" y="10" width="696" height="228" rx="18" fill="url(#skyWash)"></rect>
+              <g stroke="#CBD5E1" stroke-width="0.55" opacity="0.55">
+                <line x1="24" y1="55" x2="696" y2="55" stroke-dasharray="3 5"></line>
+                <line x1="24" y1="105" x2="696" y2="105" stroke-dasharray="3 5"></line>
+                <line x1="24" y1="155" x2="696" y2="155" stroke-dasharray="3 5"></line>
+                <line x1="24" y1="212" x2="696" y2="212" stroke-width="1.2" stroke="#94A3B8"></line>
+                <line x1="24" y1="224" x2="696" y2="224" stroke-width="0.8"></line>
+                <!-- Vertical Blueprint Ticks -->
+                <line x1="180" y1="20" x2="180" y2="212" stroke-dasharray="2 6"></line>
+                <line x1="360" y1="20" x2="360" y2="212" stroke-dasharray="2 6"></line>
+                <line x1="540" y1="20" x2="540" y2="212" stroke-dasharray="2 6"></line>
+              </g>
+
+              <!-- Drifting Eco Clouds -->
+              <g fill="#FFFFFF" opacity="0.85">
+                <g>
+                  <path d="M125,42 a10,10 0 0,1 18,-4 a12,12 0 0,1 22,2 a8,8 0 0,1 6,14 h-44 a8,8 0 0,1 -2,-12 z"></path>
+                  <animateTransform attributeName="transform" type="translate" values="0,0; 22,0; 0,0" dur="14s" repeatCount="indefinite"></animateTransform>
+                </g>
+                <g>
+                  <path d="M475,36 a9,9 0 0,1 16,-3 a11,11 0 0,1 20,2 a7,7 0 0,1 5,12 h-40 a7,7 0 0,1 -1,-11 z"></path>
+                  <animateTransform attributeName="transform" type="translate" values="0,0; -20,0; 0,0" dur="16s" repeatCount="indefinite"></animateTransform>
+                </g>
+              </g>
+
+              <!-- Sun & Solar Rays (Top Right-Center) -->
+              <g transform="translate(360, 42)">
+                <circle cx="0" cy="0" r="14" fill="#FDE68A" stroke="#D97706" stroke-width="1.5">
+                  <animate attributeName="r" values="13;15.5;13" dur="4s" repeatCount="indefinite"></animate>
+                </circle>
+                <g stroke="#D97706" stroke-width="1.5" stroke-linecap="round" opacity="0.75">
+                  <line x1="0" y1="-22" x2="0" y2="-18"></line>
+                  <line x1="0" y1="18" x2="0" y2="22"></line>
+                  <line x1="-22" y1="0" x2="-18" y2="0"></line>
+                  <line x1="18" y1="0" x2="22" y2="0"></line>
+                  <line x1="-15" y1="-15" x2="-12" y2="-12"></line>
+                  <line x1="12" y1="12" x2="15" y2="15"></line>
+                  <line x1="15" y1="-15" x2="12" y2="-12"></line>
+                  <line x1="-12" y1="12" x2="-15" y2="15"></line>
+                  <animateTransform attributeName="transform" type="rotate" from="0 0 0" to="360 0 0" dur="24s" repeatCount="indefinite"></animateTransform>
+                </g>
+              </g>
+
+              <!-- LEFT HUB: Green Industrial Park + Wind Turbine + Solar Roof -->
+              <g>
+                <!-- Wind Turbine -->
+                <line x1="56" y1="104" x2="56" y2="212" stroke="#0369A1" stroke-width="2.5" stroke-linecap="round"></line>
+                <g transform="translate(56, 104)">
+                  <g>
+                    <path d="M0,0 L-4,-28 L3,-28 Z" fill="#0369A1"></path>
+                    <path d="M0,0 L24,14 L20,20 Z" fill="#059669"></path>
+                    <path d="M0,0 L-22,16 L-25,10 Z" fill="#0284C7"></path>
+                    <animateTransform attributeName="transform" type="rotate" from="0 0 0" to="360 0 0" dur="5.5s" repeatCount="indefinite"></animateTransform>
+                  </g>
+                  <circle cx="0" cy="0" r="3.5" fill="#FFFFFF" stroke="#0369A1" stroke-width="1.5"></circle>
+                </g>
+
+                <!-- Factory Hall 1 with Sawtooth Roof & Solar Panels -->
+                <rect x="78" y="148" width="76" height="64" rx="4" fill="#EFF6FF" stroke="#0369A1" stroke-width="2"></rect>
+                <path d="M78,148 L97,130 L97,148 L116,130 L116,148 L135,130 L135,148 L154,130 L154,148" fill="#BAE6FD" stroke="#0369A1" stroke-width="1.8" stroke-linejoin="round"></path>
+                <!-- Solar Roof Strips -->
+                <polygon points="82,146 95,133 95,146" fill="url(#solarPanel)" opacity="0.7"></polygon>
+                <polygon points="101,146 114,133 114,146" fill="url(#solarPanel)" opacity="0.7"></polygon>
+                <!-- Factory Windows -->
+                <g fill="#0369A1" opacity="0.3">
+                  <rect x="88" y="162" width="12" height="10" rx="1.5"></rect>
+                  <rect x="106" y="162" width="12" height="10" rx="1.5"></rect>
+                  <rect x="124" y="162" width="12" height="10" rx="1.5"></rect>
+                  <rect x="88" y="180" width="12" height="10" rx="1.5"></rect>
+                  <rect x="106" y="180" width="12" height="10" rx="1.5"></rect>
+                </g>
+
+                <!-- Eco R&D Annex -->
+                <rect x="160" y="166" width="44" height="46" rx="4" fill="#ECFDF5" stroke="#059669" stroke-width="2"></rect>
+                <rect x="168" y="176" width="28" height="12" rx="2" fill="#A7F3D0" stroke="#059669" stroke-width="1"></rect>
+
+                <!-- Lush Trees (Gentle Sway) -->
+                <g>
+                  <circle cx="40" cy="196" r="12" fill="#10B981" opacity="0.88"></circle>
+                  <circle cx="68" cy="198" r="10" fill="#059669" opacity="0.9"></circle>
+                  <circle cx="154" cy="200" r="11" fill="#10B981" opacity="0.85"></circle>
+                  <circle cx="206" cy="201" r="9" fill="#059669" opacity="0.85"></circle>
+                  <animateTransform attributeName="transform" type="translate" values="0,0; 1.5,0; 0,0" dur="4.5s" repeatCount="indefinite"></animateTransform>
+                </g>
+              </g>
+
+              <!-- RIGHT HUB: Smart Green Urban Skyline -->
+              <g>
+                <!-- Tower 1 -->
+                <rect x="520" y="118" width="38" height="94" rx="4" fill="#EFF6FF" stroke="#0369A1" stroke-width="2"></rect>
+                <!-- Tower 2 (Tallest Eco Tower with Sky Garden) -->
+                <rect x="564" y="84" width="46" height="128" rx="4" fill="#ECFDF5" stroke="#059669" stroke-width="2"></rect>
+                <rect x="572" y="76" width="30" height="8" rx="2" fill="#10B981"></rect>
+                <line x1="587" y1="62" x2="587" y2="76" stroke="#059669" stroke-width="2"></line>
+                <circle cx="587" cy="60" r="3" fill="#D97706">
+                  <animate attributeName="opacity" values="1;0.25;1" dur="2s" repeatCount="indefinite"></animate>
+                </circle>
+                <!-- Tower 3 (Solar Amber Accent) -->
+                <rect x="616" y="132" width="36" height="80" rx="4" fill="#FEF3C7" stroke="#D97706" stroke-width="2"></rect>
+                <!-- Tower 4 -->
+                <rect x="658" y="152" width="28" height="60" rx="4" fill="#EFF6FF" stroke="#0369A1" stroke-width="1.8"></rect>
+
+                <!-- Illuminated Smart Windows -->
+                <g fill="#0369A1" opacity="0.4">
+                  <rect x="528" y="130" width="8" height="9" rx="1"></rect>
+                  <rect x="542" y="130" width="8" height="9" rx="1"></rect>
+                  <rect x="528" y="146" width="8" height="9" rx="1"></rect>
+                  <rect x="542" y="146" width="8" height="9" rx="1"></rect>
+                  <rect x="528" y="162" width="8" height="9" rx="1"></rect>
+                  <rect x="542" y="162" width="8" height="9" rx="1"></rect>
+                </g>
+                <g fill="#059669" opacity="0.45">
+                  <rect x="574" y="98" width="9" height="11" rx="1"></rect>
+                  <rect x="590" y="98" width="9" height="11" rx="1"></rect>
+                  <rect x="574" y="116" width="9" height="11" rx="1"></rect>
+                  <rect x="590" y="116" width="9" height="11" rx="1"></rect>
+                  <rect x="574" y="134" width="9" height="11" rx="1"></rect>
+                  <rect x="590" y="134" width="9" height="11" rx="1"></rect>
+                  <rect x="574" y="152" width="9" height="11" rx="1"></rect>
+                  <rect x="590" y="152" width="9" height="11" rx="1"></rect>
+                </g>
+                <g fill="#D97706" opacity="0.45">
+                  <rect x="624" y="144" width="7" height="9" rx="1"></rect>
+                  <rect x="637" y="144" width="7" height="9" rx="1"></rect>
+                  <rect x="624" y="160" width="7" height="9" rx="1"></rect>
+                  <rect x="637" y="160" width="7" height="9" rx="1"></rect>
+                </g>
+                <circle cx="514" cy="200" r="10" fill="#10B981" opacity="0.88"></circle>
+                <circle cx="690" cy="201" r="9" fill="#059669" opacity="0.88"></circle>
+              </g>
+
+              <!-- CENTER: Kinetic Connecting Bridge & Flowing Energy Pulses -->
+              <!-- Bridge Pylons / Suspension Cables -->
+              <g stroke="#0369A1" stroke-width="1.4" opacity="0.4">
+                <line x1="245" y1="108" x2="245" y2="212"></line>
+                <line x1="302" y1="86" x2="302" y2="212"></line>
+                <line x1="360" y1="78" x2="360" y2="212"></line>
+                <line x1="418" y1="86" x2="418" y2="212"></line>
+                <line x1="475" y1="108" x2="475" y2="212"></line>
+              </g>
+
+              <!-- Main Bridge Arcs -->
+              <use href="#bridgeFlowPath1" fill="none" stroke="url(#bridgeArc)" stroke-width="4.5" stroke-linecap="round"></use>
+              <use href="#bridgeFlowPath2" fill="none" stroke="#059669" stroke-width="2" stroke-dasharray="6 6">
+                <animate attributeName="stroke-dashoffset" from="0" to="-48" dur="2.5s" repeatCount="indefinite"></animate>
+              </use>
+
+              <!-- Animated Energy / Data Particles Flowing Both Ways -->
+              <circle r="5" fill="#0369A1">
+                <animateMotion dur="4.2s" repeatCount="indefinite">
+                  <mpath href="#bridgeFlowPath1"></mpath>
+                </animateMotion>
+              </circle>
+              <circle r="4" fill="#D97706">
+                <animateMotion dur="4.2s" begin="2.1s" repeatCount="indefinite">
+                  <mpath href="#bridgeFlowPath1"></mpath>
+                </animateMotion>
+              </circle>
+              <circle r="4" fill="#10B981">
+                <animateMotion dur="4.8s" repeatCount="indefinite">
+                  <mpath href="#bridgeFlowPath2"></mpath>
+                </animateMotion>
+              </circle>
+
+              <!-- Central Pulsing Connection Node -->
+              <g transform="translate(360, 78)">
+              </g>
+
+              <!-- Ground Eco-Transit Glider Moving Back & Forth -->
+              <line x1="210" y1="204" x2="510" y2="204" stroke="#0369A1" stroke-width="2" stroke-opacity="0.25"></line>
+              <g>
+                <rect x="-14" y="-5" width="28" height="8" rx="4" fill="#0369A1"></rect>
+                <rect x="-8" y="-3" width="16" height="3" rx="1.5" fill="#BAE6FD"></rect>
+                <animateMotion dur="7s" repeatCount="indefinite" keyPoints="0;1;0" keyTimes="0;0.5;1" calcMode="linear">
+                  <mpath href="#transitPath"></mpath>
+                </animateMotion>
+              </g>
+            </svg>
+          </div>
+        </div>
+
+        <!-- Bottom: 2-Column Split (Left: Text, Right: 4-Photo Grid incl. 2 VSIP 3 Photos) -->
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center mb-16">
+          <div class="lg:col-span-6 space-y-6">
+            <h2 class="text-2xl sm:text-4xl font-extrabold text-cobaltTech tracking-tight leading-tight text-balance">
+              Tiên phong với mô hình khu công nghiệp hiện đại
+            </h2>
+
+            <p class="text-base sm:text-lg text-slate-700 leading-relaxed text-pretty">
+              Ra đời năm 1996 từ sáng kiến hợp tác giữa hai Chính phủ Việt Nam và Singapore, hình thành liên doanh giữa Becamex và Sembcorp, đặt nền móng cho mô hình hợp tác kinh tế thành công giữa hai quốc gia. Với dự án đầu tiên đặt tại Bình Dương (nay thuộc TPHCM), VSIP đã vươn lên trở thành biểu tượng tiêu biểu nhất cho sự thành công của quan hệ hợp tác kinh tế song phương.
+            </p>
+
+            <p class="text-base sm:text-lg text-slate-700 leading-relaxed text-pretty">
+              Sau ba thập niên, từ một khu công nghiệp khởi đầu, VSIP đã mở rộng thành mạng lưới kiểu mẫu về mô hình phát triển công nghiệp – đô thị – dịch vụ tích hợp, góp phần chuyển dịch mạnh mẽ cơ cấu kinh tế, thúc đẩy đô thị hóa, nâng cao chất lượng sống cho người dân và đưa Việt Nam tham gia sâu hơn vào chuỗi cung ứng toàn cầu.
+            </p>
+          </div>
+
+          <!-- Right Column: 4-Photo Grid (Becamex-Sembcorp, Ông Nguyễn Văn Hùng, + 2 VSIP 3 Photos) -->
+          <div class="lg:col-span-6">
+            <div class="grid grid-cols-2 gap-4">
+              <div class="clip-reveal rounded-2xl overflow-hidden border border-cobaltTech/20 shadow-sm aspect-[4/3] bg-white is-revealed">
+                <img src="/assets/aistudio/VSIP_l__h_nh_m_u_h_p_t_c_th_nh_c_ng_gi_a_Becamex_v_i_Sembcorp_v__gi_a_hai_Ch_nh_ph__Vi_t_Nam_Singapore_trong_30_n_m_qua_26cd5144.jpg" alt="Hợp tác Becamex và Sembcorp" loading="lazy" class="w-full h-full object-cover hover:scale-105 transition-transform duration-700">
+              </div>
+              <div class="clip-reveal rounded-2xl overflow-hidden border border-emeraldEco/20 shadow-sm aspect-[4/3] bg-white is-revealed">
+                <img src="/assets/aistudio/_ng_Nguy_n_V_n_H_ng__Ch__t_ch_H_QT_T_p__o_n_Becamex____ng_Ch__t_ch_Li_n_doanh_VSIP__th__hai_b_n_ph_i__gi_i_thi_u_v__m__h_nh_Khu____th___khoa___h_c__c_ng_ngh__B_c_TPHCM_de7414d2.jpg" alt="Ông Nguyễn Văn Hùng" loading="lazy" class="w-full h-full object-cover hover:scale-105 transition-transform duration-700">
+              </div>
+              <div class="clip-reveal rounded-2xl overflow-hidden border border-emeraldEco/20 shadow-sm aspect-[4/3] bg-white is-revealed">
+                <img src="/assets/aistudio/Khu_c_ng_nghi_p_VSIP_3__ph__ng_B_nh_C___TPHCM__l__m_u_h_nh_VSIP_2.0__ang____c_li_n_doanh_ph_t_tri_n_c31a0819.jpg" alt="Khu công nghiệp VSIP 3" loading="lazy" class="w-full h-full object-cover hover:scale-105 transition-transform duration-700">
+              </div>
+              <div class="clip-reveal rounded-2xl overflow-hidden border border-cobaltTech/20 shadow-sm aspect-[4/3] bg-white is-revealed">
+                <img src="/assets/aistudio/vsip_3_binh_duong_1_3d0ef6db.webp" alt="Khu công nghiệp VSIP 3 Bình Dương" loading="lazy" class="w-full h-full object-cover hover:scale-105 transition-transform duration-700">
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Bottom: 5-Card Bento Grid -->
+        <div class="bento-grid grid grid-cols-1 md:grid-cols-6 gap-5">
+          <!-- Card 1 (Large Blue Tint) -->
+          
+
+          <!-- Card 2 -->
+          
+
+          <!-- Card 3 -->
+          <div class="bento-card cursor-pointer md:col-span-3 rounded-[24px] bg-gradient-to-br from-iceblue to-white border border-emeraldEco/25 p-7 shadow-sm hover:shadow-lg hover:shadow-emeraldEco/10 transition-shadow duration-300 flex flex-col justify-between gap-5 select-none">
+            <div class="flex items-center justify-between">
+              <span class="w-16 h-16 rounded-2xl bg-cobaltTech/10 text-cobaltTech flex items-center justify-center shadow-inner">
+                <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="map-pinned" class="lucide lucide-map-pinned w-8 h-8 bento-anim-float"><path d="M18 8c0 3.613-3.869 7.429-5.393 8.795a1 1 0 0 1-1.214 0C9.87 15.429 6 11.613 6 8a6 6 0 0 1 12 0"></path><circle cx="12" cy="8" r="2"></circle><path d="M8.714 14h-3.71a1 1 0 0 0-.948.683l-2.004 6A1 1 0 0 0 3 22h18a1 1 0 0 0 .948-1.316l-2-6a1 1 0 0 0-.949-.684h-3.712"></path></svg>
+              </span>
+            </div>
+            <div>
+              <div class="flex items-baseline gap-2 mb-2">
+                <span class="counter-num text-4xl sm:text-5xl font-extrabold text-cobaltTech tabular-nums" data-target="31">31</span>
+                <span class="text-lg font-bold text-slate-400">/</span>
+                <span class="counter-num text-3xl sm:text-4xl font-extrabold text-emeraldEco tabular-nums" data-target="19">19</span>
+              </div>
+              <p class="text-base sm:text-lg font-bold text-slateDeep">31 dự án tại 19 tỉnh, thành phố</p>
+            </div>
+          </div>
+
+          <!-- Card 4 (Amber Highlight) -->
+          <div class="bento-card cursor-pointer md:col-span-3 rounded-[24px] bg-white border border-emeraldEco/25 p-7 shadow-sm hover:shadow-lg hover:shadow-emeraldEco/10 transition-shadow duration-300 flex flex-col justify-between gap-5 select-none">
+            <div class="flex items-center justify-between">
+              <span class="w-16 h-16 rounded-2xl bg-emeraldEco/10 text-emeraldEco flex items-center justify-center shadow-inner">
+                <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="layers" class="lucide lucide-layers w-8 h-8 bento-anim-pulse"><path d="M12.83 2.18a2 2 0 0 0-1.66 0L2.6 6.08a1 1 0 0 0 0 1.83l8.58 3.91a2 2 0 0 0 1.66 0l8.58-3.9a1 1 0 0 0 0-1.83z"></path><path d="M2 12a1 1 0 0 0 .58.91l8.6 3.91a2 2 0 0 0 1.65 0l8.58-3.9A1 1 0 0 0 22 12"></path><path d="M2 17a1 1 0 0 0 .58.91l8.6 3.91a2 2 0 0 0 1.65 0l8.58-3.9A1 1 0 0 0 22 17"></path></svg>
+              </span>
+            </div>
+            <div>
+              <div class="text-4xl sm:text-5xl font-extrabold text-emeraldEco tabular-nums mb-2">
+                <span class="counter-num" data-target="16000" data-format="dot">16.000</span><span class="text-2xl font-bold ml-1">ha</span>
+              </div>
+              <p class="text-base sm:text-lg font-bold text-slateDeep">tổng diện tích đất công nghiệp và đô thị đạt trên 16.000ha</p>
+            </div>
+          </div>
+
+          <!-- Card 5 (Emerald Highlight) -->
+          <div class="bento-card cursor-pointer md:col-span-2 rounded-[24px] bg-white border border-emeraldEco/25 p-7 shadow-sm hover:shadow-lg hover:shadow-emeraldEco/10 transition-shadow duration-300 flex flex-col justify-between gap-5 select-none">
+            <div class="flex items-center justify-between">
+              <span class="w-16 h-16 rounded-2xl bg-cobaltTech/10 text-cobaltTech flex items-center justify-center shadow-inner">
+                <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="globe-2" class="lucide lucide-globe-2 w-8 h-8 bento-anim-spin"><path d="M21.54 15H17a2 2 0 0 0-2 2v4.54"></path><path d="M7 3.34V5a3 3 0 0 0 3 3a2 2 0 0 1 2 2c0 1.1.9 2 2 2a2 2 0 0 0 2-2c0-1.1.9-2 2-2h3.17"></path><path d="M11 21.95V18a2 2 0 0 0-2-2a2 2 0 0 1-2-2v-1a2 2 0 0 0-2-2H2.05"></path><circle cx="12" cy="12" r="10"></circle></svg>
+              </span>
+            </div>
+            <div>
+              <div class="text-3xl sm:text-4xl font-extrabold text-cobaltTech tabular-nums mb-2">
+                &gt;<span class="counter-num" data-target="1000" data-format="dot">1.000</span>
+              </div>
+              <p class="text-base font-bold text-slateDeep leading-snug">thu hút hơn 1.000 nhà đầu tư từ 30 quốc gia và vùng lãnh thổ</p>
+            </div>
+          </div>
+        <div class="bento-card cursor-pointer md:col-span-2 rounded-[24px] bg-gradient-to-br from-amber-50 to-white border border-amberSolar/35 p-7 shadow-sm hover:shadow-lg hover:shadow-amberSolar/15 transition-shadow duration-300 flex flex-col justify-between gap-5 select-none">
+            <div class="flex items-center justify-between">
+              <span class="w-16 h-16 rounded-2xl bg-amberSolar/15 text-amberSolar flex items-center justify-center shadow-inner">
+                <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="trending-up" class="lucide lucide-trending-up w-8 h-8 bento-anim-trend"><path d="M16 7h6v6"></path><path d="m22 7-8.5 8.5-5-5L2 17"></path></svg>
+              </span>
+            </div>
+            <div>
+              <div class="text-3xl sm:text-4xl font-extrabold text-amberSolar tabular-nums mb-2">
+                &gt;<span class="counter-num" data-target="32">32</span> <span class="text-xl font-bold">tỷ USD</span>
+              </div>
+              <p class="text-base font-bold text-slateDeep leading-snug">tổng vốn thu hút đầu tư trên 32 tỷ USD</p>
+            </div>
+          </div><div class="bento-card cursor-pointer md:col-span-2 rounded-[24px] bg-gradient-to-br from-icemint to-white border border-emeraldEco/35 p-7 shadow-sm hover:shadow-lg hover:shadow-emeraldEco/15 transition-shadow duration-300 flex flex-col justify-between gap-5 select-none">
+            <div class="flex items-center justify-between">
+              <span class="w-16 h-16 rounded-2xl bg-emeraldEco/15 text-emeraldEco flex items-center justify-center shadow-inner">
+                <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="users" class="lucide lucide-users w-8 h-8 bento-anim-pulse"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"></path><path d="M16 3.128a4 4 0 0 1 0 7.744"></path><path d="M22 21v-2a4 4 0 0 0-3-3.87"></path><circle cx="9" cy="7" r="4"></circle></svg>
+              </span>
+            </div>
+            <div>
+              <div class="text-3xl sm:text-4xl font-extrabold text-emeraldEco tabular-nums mb-2">
+                &gt;<span class="counter-num" data-target="1">1</span> <span class="text-xl font-bold">triệu</span>
+              </div>
+              <p class="text-base font-bold text-slateDeep leading-snug">tạo ra hơn 1 triệu việc làm</p>
+            </div>
+          </div></div>
+      </div>
+    </section>
+
+    <!-- =================================================================== -->
+    <!-- PHÂN ĐOẠN 3: TRÍCH DẪN LÃNH ĐẠO TPHCM                               -->
+    <!-- =================================================================== -->
+    <section id="sec-quote-hcmc" class="relative py-20 lg:py-28 bg-iceblue overflow-hidden border-b border-cobaltTech/15">
+      <!-- Oversized Faded Quotation Mark SVG (Left) -->
+      <svg class="absolute top-8 left-4 sm:left-12 w-36 h-36 sm:w-52 sm:h-52 text-cobaltTech/10 pointer-events-none" viewBox="0 0 120 100" fill="currentColor" aria-hidden="true">
+        <path d="M28,16 C12,24 4,40 4,58 C4,75 15,86 28,86 C40,86 48,77 48,66 C48,55 40,48 30,48 C27,48 25,49 23,50 C25,38 33,28 45,22 L38,12 C34,13 31,14 28,16 Z M84,16 C68,24 60,40 60,58 C60,75 71,86 84,86 C96,86 104,77 104,66 C104,55 96,48 86,48 C83,48 81,49 79,50 C81,38 89,28 101,22 L94,12 C90,13 87,14 84,16 Z"></path>
+      </svg>
+
+      <!-- Fine-line Skyline SVG: Đô thị Khoa học - Công nghệ Bắc TPHCM (Right) -->
+      <svg class="hidden md:block absolute bottom-0 right-0 w-[440px] lg:w-[560px] h-auto text-cobaltTech/20 pointer-events-none" viewBox="0 0 560 220" fill="none" stroke="currentColor" stroke-width="1.3" aria-hidden="true">
+        <path d="M20,218 L540,218"></path>
+        <path d="M55,218 L55,140 L92,140 L92,218 M104,218 L104,98 L148,80 L148,218 M160,218 L160,122 L205,122 L205,218"></path>
+        <path d="M220,218 L220,58 L268,42 L292,58 L292,218"></path>
+        <path d="M308,218 L308,110 L356,110 L356,218 M370,218 L370,84 L412,84 L412,218 M428,218 L428,136 L478,136 L478,218"></path>
+        <!-- Science & Tech Orbit Lines -->
+        <ellipse cx="256" cy="48" rx="44" ry="12" transform="rotate(-12 256 48)" stroke="#059669" stroke-opacity="0.35"></ellipse>
+        <circle cx="298" cy="40" r="3.5" fill="#059669" fill-opacity="0.4"></circle>
+        <path d="M126,110 L126,218 M256,65 L256,218 M391,100 L391,218" stroke-dasharray="3 4"></path>
+      </svg>
+
+      <div class="max-w-7xl mx-auto px-5 sm:px-8 lg:px-14 relative z-10">
+        <div class="rounded-3xl bg-white/85 glass-light border border-cobaltTech/15 p-6 sm:p-10 lg:p-12 shadow-sm">
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-center">
+            <!-- Left Column: Portrait Photo -->
+            <div class="lg:col-span-5">
+              <div class="clip-reveal rounded-3xl overflow-hidden border border-cobaltTech/20 shadow-lg shadow-cobaltTech/15 aspect-[4/3] bg-white is-revealed">
+                <img src="/assets/aistudio/Ch__t_ch_UBND_TPHCM_L__Qu_c_Phong_ph_t_bi_u_t_i_l__k__ni_m_30_n_m_th_nh_l_p_VSIP_45a58fe2.jpg" alt="Đồng chí Lê Quốc Phong" loading="lazy" class="w-full h-full object-cover hover:scale-105 transition-transform duration-700">
+              </div>
+            </div>
+
+            <!-- Right Column: Verbatim Quote -->
+            <div class="lg:col-span-7">
+              <div class="flex items-center gap-3 mb-5">
+                <span class="w-10 h-1 bg-emeraldEco rounded-full"></span>
+                
+              </div>
+
+              <blockquote id="quote-hcmc-text" class="font-serif text-lg sm:text-2xl lg:text-[1.55rem] leading-[1.65] text-slateDeep">
+                <span class="font-semibold text-cobaltTech not-italic">Đồng chí Lê Quốc Phong, Ủy viên Trung ương Đảng, Phó Bí Thư Thành ủy, Chủ tịch UBND TPHCM:</span>
+                <span class="italic quote-reveal-target">
+                  Trong bối cảnh TPHCM mở rộng không gian kinh tế sau hợp nhất, cộng hưởng thế mạnh của ba cực động lực, Thành phố xác định
+                  <span class="relative inline-block font-semibold text-emeraldEco not-italic px-0.5">
+                    VSIP 2.0
+                    <svg class="absolute -bottom-1 left-0 w-full h-2.5 overflow-visible" viewBox="0 0 100 10" preserveAspectRatio="none">
+                      <path class="svg-draw-on-scroll" d="M2,7 Q50,1 98,6" fill="none" stroke="#059669" stroke-width="2.8" stroke-linecap="round"></path>
+                    </svg>
+                  </span>
+                  là chương trình hợp tác trọng điểm, cam kết hoàn thiện quy hoạch, ưu tiên hạ tầng liên vùng và cải cách thủ tục hành chính để thúc đẩy
+                  <span class="relative inline-block font-semibold text-emeraldEco not-italic px-0.5">
+                    VSIP 2.0
+                    <svg class="absolute -bottom-1 left-0 w-full h-2.5 overflow-visible" viewBox="0 0 100 10" preserveAspectRatio="none">
+                      <path class="svg-draw-on-scroll" d="M2,7 Q50,1 98,6" fill="none" stroke="#059669" stroke-width="2.8" stroke-linecap="round"></path>
+                    </svg>
+                  </span>
+                  trở thành hệ sinh thái đổi mới sáng tạo, phát triển xanh thực chất gắn với Đô thị Khoa học – Công nghệ Bắc TPHCM
+                </span>
+              </blockquote>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =================================================================== -->
+    <!-- PHÂN ĐOẠN 4: SCROLLYTELLING — 7 KHU CÔNG NGHIỆP VSIP TIÊU BIỂU      -->
+    <!-- =================================================================== -->
+    <section id="sec-parks" class="relative py-20 lg:py-28">
+      <div class="max-w-7xl mx-auto px-5 sm:px-8 lg:px-14">
+        <div class="mb-8 lg:mb-10 max-w-2xl">
+          <h2 class="text-2xl sm:text-4xl font-extrabold text-slateDeep tracking-tight text-balance">
+            Một số khu công nghiệp VSIP tiêu biểu
+          </h2>
+        </div>
+
+        <!-- TẦNG 1: BIỂU ĐỒ SO SÁNH VỐN FDI TOÀN CHIỀU NGANG -->
+        <div id="fdi-chart-card" class="relative w-full rounded-3xl bg-gradient-to-br from-white via-[#F4FAFF] to-[#ECFDF5]/65 border border-cobaltTech/15 shadow-[0_22px_55px_-20px_rgba(3,105,161,0.18)] overflow-hidden p-5 sm:p-8 lg:p-10 mb-12">
+          <!-- Top Gradient Accent Hairline -->
+          <div class="absolute top-0 inset-x-0 h-1 bg-gradient-to-r from-[#0369A1] via-[#059669] to-[#D97706]" aria-hidden="true"></div>
+
+          <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 mb-8">
+            <div>
+              <h3 class="text-lg sm:text-xl font-extrabold text-slateDeep tracking-tight">Vốn thu hút FDI</h3>
+            </div>
+          </div>
+
+          <!-- Vertical Bar Chart (Taller Architectural Stage, 7 Columns sorted by FDI scale) -->
+          <div class="relative pt-4">
+            <!-- Subtle Blueprint Wash Behind Bars -->
+            <div class="pointer-events-none absolute inset-x-0 top-0 bottom-[56px] rounded-2xl bg-gradient-to-b from-iceblue/40 via-white/30 to-icemint/35 border border-slate-200/50" aria-hidden="true"></div>
+
+            <!-- Proportional Horizontal Reference Gridlines + Y-Axis Scale -->
+            <div class="pointer-events-none absolute inset-x-0 top-0 bottom-[56px]" aria-hidden="true">
+              <div class="absolute inset-x-0 flex items-center gap-2 pl-2 sm:pl-3" style="bottom: 87%;">
+                <span class="w-8 sm:w-10 text-right text-[10px] sm:text-xs font-bold text-slate-400 tabular-nums shrink-0 -translate-y-1/2">6 tỷ</span>
+                <div class="flex-1 border-b border-dashed border-cobaltTech/15"></div>
+              </div>
+              <div class="absolute inset-x-0 flex items-center gap-2 pl-2 sm:pl-3" style="bottom: 58%;">
+                <span class="w-8 sm:w-10 text-right text-[10px] sm:text-xs font-bold text-slate-400 tabular-nums shrink-0 -translate-y-1/2">4 tỷ</span>
+                <div class="flex-1 border-b border-dashed border-cobaltTech/15"></div>
+              </div>
+              <div class="absolute inset-x-0 flex items-center gap-2 pl-2 sm:pl-3" style="bottom: 29%;">
+                <span class="w-8 sm:w-10 text-right text-[10px] sm:text-xs font-bold text-slate-400 tabular-nums shrink-0 -translate-y-1/2">2 tỷ</span>
+                <div class="flex-1 border-b border-dashed border-cobaltTech/15"></div>
+              </div>
+              <div class="absolute inset-x-0 bottom-0 flex items-end gap-2 pl-2 sm:pl-3">
+                <span class="w-8 sm:w-10 text-right text-[10px] sm:text-xs font-bold text-slate-400 tabular-nums shrink-0 leading-none translate-y-1.5">0</span>
+                <div class="flex-1 border-b-2 border-slate-300/90"></div>
+              </div>
+            </div>
+
+            <div id="fdi-columns-grid" class="relative z-10 pl-10 sm:pl-14 pr-2 sm:pr-4 grid grid-cols-7 gap-1 sm:gap-4 items-end">
+              <!-- Column 1: VSIP 2 Bình Dương (6 tỷ USD) -->
+              <button type="button" class="fdi-col-btn group flex flex-col items-center justify-end focus:outline-none cursor-pointer" data-park-id="1" data-pct="100">
+                <div class="w-full h-[250px] sm:h-[320px] lg:h-[350px] flex flex-col items-center justify-end">
+                  <span class="fdi-col-val inline-flex items-center px-1.5 sm:px-2.5 py-0.5 rounded-full bg-amber-50 border border-amber-300/80 shadow-xs text-[9px] sm:text-xs font-extrabold mb-2 tabular-nums whitespace-nowrap text-amberSolar transition-all duration-300">6 tỷ<span class="hidden sm:inline">&nbsp;USD</span></span>
+                  <div class="fdi-col-bar relative overflow-hidden w-full max-w-[58px] rounded-t-2xl border-t-2 border-white/60 origin-bottom group-hover:-translate-y-0.5" style="height: 87%;">
+                    <div class="absolute inset-y-0 left-0 w-1/3 bg-gradient-to-r from-white/25 to-transparent pointer-events-none"></div>
+                  </div>
+                </div>
+                <div class="mt-3 h-11 flex flex-col items-center justify-start gap-1">
+                  <span class="fdi-col-name text-[9.5px] sm:text-xs font-bold text-center leading-tight line-clamp-2 text-slate-600 transition-colors">VSIP 2 Bình Dương</span>
+                  <span class="fdi-col-dot w-1.5 h-1.5 rounded-full bg-emeraldEco opacity-0 scale-50 transition-all duration-300"></span>
+                </div>
+              </button>
+
+              <!-- Column 2: VSIP 1 Bình Dương (3,8 tỷ USD) -->
+              <button type="button" class="fdi-col-btn is-col-active group flex flex-col items-center justify-end focus:outline-none cursor-pointer" data-park-id="0" data-pct="63">
+                <div class="w-full h-[250px] sm:h-[320px] lg:h-[350px] flex flex-col items-center justify-end">
+                  <span class="fdi-col-val inline-flex items-center px-1.5 sm:px-2.5 py-0.5 rounded-full bg-white/95 border border-slate-200/90 shadow-xs text-[9px] sm:text-xs font-extrabold mb-2 tabular-nums whitespace-nowrap text-slateDeep transition-all duration-300">3,8 tỷ<span class="hidden sm:inline">&nbsp;USD</span></span>
+                  <div class="fdi-col-bar relative overflow-hidden w-full max-w-[58px] rounded-t-2xl border-t-2 border-white/60 origin-bottom group-hover:-translate-y-0.5" style="height: 55%;">
+                    <div class="absolute inset-y-0 left-0 w-1/3 bg-gradient-to-r from-white/25 to-transparent pointer-events-none"></div>
+                  </div>
+                </div>
+                <div class="mt-3 h-11 flex flex-col items-center justify-start gap-1">
+                  <span class="fdi-col-name text-[9.5px] sm:text-xs font-bold text-center leading-tight line-clamp-2 text-slateDeep transition-colors">VSIP 1 Bình Dương</span>
+                  <span class="fdi-col-dot w-1.5 h-1.5 rounded-full bg-emeraldEco opacity-0 scale-50 transition-all duration-300"></span>
+                </div>
+              </button>
+
+              <!-- Column 3: VSIP Bắc Ninh 1 (3,1 tỷ USD) -->
+              <button type="button" class="fdi-col-btn group flex flex-col items-center justify-end focus:outline-none cursor-pointer" data-park-id="2" data-pct="52">
+                <div class="w-full h-[250px] sm:h-[320px] lg:h-[350px] flex flex-col items-center justify-end">
+                  <span class="fdi-col-val inline-flex items-center px-1.5 sm:px-2.5 py-0.5 rounded-full bg-white/95 border border-slate-200/90 shadow-xs text-[9px] sm:text-xs font-extrabold mb-2 tabular-nums whitespace-nowrap text-slateDeep transition-all duration-300">3,1 tỷ<span class="hidden sm:inline">&nbsp;USD</span></span>
+                  <div class="fdi-col-bar relative overflow-hidden w-full max-w-[58px] rounded-t-2xl border-t-2 border-white/60 origin-bottom group-hover:-translate-y-0.5" style="height: 45%;">
+                    <div class="absolute inset-y-0 left-0 w-1/3 bg-gradient-to-r from-white/25 to-transparent pointer-events-none"></div>
+                  </div>
+                </div>
+                <div class="mt-3 h-11 flex flex-col items-center justify-start gap-1">
+                  <span class="fdi-col-name text-[9.5px] sm:text-xs font-bold text-center leading-tight line-clamp-2 text-slate-600 transition-colors">VSIP Bắc Ninh 1</span>
+                  <span class="fdi-col-dot w-1.5 h-1.5 rounded-full bg-emeraldEco opacity-0 scale-50 transition-all duration-300"></span>
+                </div>
+              </button>
+
+              <!-- Column 4: VSIP Nghệ An 1 (2,1 tỷ USD) -->
+              <button type="button" class="fdi-col-btn group flex flex-col items-center justify-end focus:outline-none cursor-pointer" data-park-id="5" data-pct="35">
+                <div class="w-full h-[250px] sm:h-[320px] lg:h-[350px] flex flex-col items-center justify-end">
+                  <span class="fdi-col-val inline-flex items-center px-1.5 sm:px-2.5 py-0.5 rounded-full bg-white/95 border border-slate-200/90 shadow-xs text-[9px] sm:text-xs font-extrabold mb-2 tabular-nums whitespace-nowrap text-slateDeep transition-all duration-300">2,1 tỷ<span class="hidden sm:inline">&nbsp;USD</span></span>
+                  <div class="fdi-col-bar relative overflow-hidden w-full max-w-[58px] rounded-t-2xl border-t-2 border-white/60 origin-bottom group-hover:-translate-y-0.5" style="height: 30.5%;">
+                    <div class="absolute inset-y-0 left-0 w-1/3 bg-gradient-to-r from-white/25 to-transparent pointer-events-none"></div>
+                  </div>
+                </div>
+                <div class="mt-3 h-11 flex flex-col items-center justify-start gap-1">
+                  <span class="fdi-col-name text-[9.5px] sm:text-xs font-bold text-center leading-tight line-clamp-2 text-slate-600 transition-colors">VSIP Nghệ An 1</span>
+                  <span class="fdi-col-dot w-1.5 h-1.5 rounded-full bg-emeraldEco opacity-0 scale-50 transition-all duration-300"></span>
+                </div>
+              </button>
+
+              <!-- Column 5: VSIP Quảng Ngãi 1 (1,4 tỷ USD) -->
+              <button type="button" class="fdi-col-btn group flex flex-col items-center justify-end focus:outline-none cursor-pointer" data-park-id="6" data-pct="23">
+                <div class="w-full h-[250px] sm:h-[320px] lg:h-[350px] flex flex-col items-center justify-end">
+                  <span class="fdi-col-val inline-flex items-center px-1.5 sm:px-2.5 py-0.5 rounded-full bg-white/95 border border-slate-200/90 shadow-xs text-[9px] sm:text-xs font-extrabold mb-2 tabular-nums whitespace-nowrap text-slateDeep transition-all duration-300">1,4 tỷ<span class="hidden sm:inline">&nbsp;USD</span></span>
+                  <div class="fdi-col-bar relative overflow-hidden w-full max-w-[58px] rounded-t-2xl border-t-2 border-white/60 origin-bottom group-hover:-translate-y-0.5" style="height: 20.5%;">
+                    <div class="absolute inset-y-0 left-0 w-1/3 bg-gradient-to-r from-white/25 to-transparent pointer-events-none"></div>
+                  </div>
+                </div>
+                <div class="mt-3 h-11 flex flex-col items-center justify-start gap-1">
+                  <span class="fdi-col-name text-[9.5px] sm:text-xs font-bold text-center leading-tight line-clamp-2 text-slate-600 transition-colors">VSIP Quảng Ngãi 1</span>
+                  <span class="fdi-col-dot w-1.5 h-1.5 rounded-full bg-emeraldEco opacity-0 scale-50 transition-all duration-300"></span>
+                </div>
+              </button>
+
+              <!-- Column 6: VSIP Bắc Ninh 2 (1,2 tỷ USD) -->
+              <button type="button" class="fdi-col-btn group flex flex-col items-center justify-end focus:outline-none cursor-pointer" data-park-id="4" data-pct="20">
+                <div class="w-full h-[250px] sm:h-[320px] lg:h-[350px] flex flex-col items-center justify-end">
+                  <span class="fdi-col-val inline-flex items-center px-1.5 sm:px-2.5 py-0.5 rounded-full bg-white/95 border border-slate-200/90 shadow-xs text-[9px] sm:text-xs font-extrabold mb-2 tabular-nums whitespace-nowrap text-slateDeep transition-all duration-300">1,2 tỷ<span class="hidden sm:inline">&nbsp;USD</span></span>
+                  <div class="fdi-col-bar relative overflow-hidden w-full max-w-[58px] rounded-t-2xl border-t-2 border-white/60 origin-bottom group-hover:-translate-y-0.5" style="height: 17.5%;">
+                    <div class="absolute inset-y-0 left-0 w-1/3 bg-gradient-to-r from-white/25 to-transparent pointer-events-none"></div>
+                  </div>
+                </div>
+                <div class="mt-3 h-11 flex flex-col items-center justify-start gap-1">
+                  <span class="fdi-col-name text-[9.5px] sm:text-xs font-bold text-center leading-tight line-clamp-2 text-slate-600 transition-colors">VSIP Bắc Ninh 2</span>
+                  <span class="fdi-col-dot w-1.5 h-1.5 rounded-full bg-emeraldEco opacity-0 scale-50 transition-all duration-300"></span>
+                </div>
+              </button>
+
+              <!-- Column 7: VSIP Hải Dương (540 triệu USD) -->
+              <button type="button" class="fdi-col-btn group flex flex-col items-center justify-end focus:outline-none cursor-pointer" data-park-id="3" data-pct="9">
+                <div class="w-full h-[250px] sm:h-[320px] lg:h-[350px] flex flex-col items-center justify-end">
+                  <span class="fdi-col-val inline-flex items-center px-1.5 sm:px-2.5 py-0.5 rounded-full bg-white/95 border border-slate-200/90 shadow-xs text-[9px] sm:text-xs font-extrabold mb-2 tabular-nums whitespace-nowrap text-slateDeep transition-all duration-300">540tr<span class="hidden sm:inline">iệu</span></span>
+                  <div class="fdi-col-bar relative overflow-hidden w-full max-w-[58px] rounded-t-2xl border-t-2 border-white/60 origin-bottom group-hover:-translate-y-0.5" style="height: 9%;">
+                    <div class="absolute inset-y-0 left-0 w-1/3 bg-gradient-to-r from-white/25 to-transparent pointer-events-none"></div>
+                  </div>
+                </div>
+                <div class="mt-3 h-11 flex flex-col items-center justify-start gap-1">
+                  <span class="fdi-col-name text-[9.5px] sm:text-xs font-bold text-center leading-tight line-clamp-2 text-slate-600 transition-colors">VSIP Hải Dương</span>
+                  <span class="fdi-col-dot w-1.5 h-1.5 rounded-full bg-emeraldEco opacity-0 scale-50 transition-all duration-300"></span>
+                </div>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- TẦNG 2: BỐ CỤC 2 CỘT (45% TRÁI NỘI DUNG — 55% PHẢI HÌNH ẢNH GHIM CỐ ĐỊNH) -->
+        <div class="grid grid-cols-1 lg:grid-cols-[45fr_55fr] gap-8 items-start">
+
+          <!-- CỘT TRÁI: 7 Thẻ Dự Án (Không chứa ảnh bên trong) -->
+          <div class="space-y-5 order-2 lg:order-1">
+
+            <!-- Card 1: VSIP 1 Bình Dương -->
+            <article class="project-card is-active cursor-pointer rounded-3xl bg-white border border-slate-200 p-6 shadow-sm" data-park-id="0" data-name="VSIP 1 Bình Dương" data-year="1996" data-hub-label="TPHCM (Bình Dương)" data-fdi-text="3,8 tỷ USD" data-fill="100">
+              <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-5">
+                <div class="flex-1 space-y-3.5">
+                  <div class="flex items-center gap-2.5">
+                    <span class="px-3 py-1 rounded-full bg-cobaltTech/10 text-cobaltTech text-xs font-bold">1996</span>
+                    <span class="text-xs font-bold uppercase tracking-wider text-emeraldEco">TPHCM (Bình Dương)</span>
+                  </div>
+                  <p class="text-sm sm:text-base text-slateDeep leading-relaxed font-medium">
+                    - VSIP 1 Bình Dương (TPHCM) khởi công năm 1996, diện tích 500 ha, tổng vốn đầu tư 140 triệu USD, thu hút 205 doanh nghiệp, tỷ lệ lấp đầy 100%, thu hút vốn FDI 3,8 tỷ USD.
+                  </p>
+                  <div class="grid grid-cols-3 gap-2.5 pt-1">
+                    <div class="rounded-2xl bg-slate-50 p-2.5 border border-slate-100">
+                      <div class="text-[11px] font-semibold text-slate-500">Diện tích</div>
+                      <div class="text-sm sm:text-base font-extrabold text-cobaltTech tabular-nums">500 ha</div>
+                    </div>
+                    <div class="rounded-2xl bg-slate-50 p-2.5 border border-slate-100">
+                      <div class="text-[11px] font-semibold text-slate-500">Vốn đầu tư</div>
+                      <div class="text-sm sm:text-base font-extrabold text-slateDeep tabular-nums">140 triệu USD</div>
+                    </div>
+                    <div class="rounded-2xl bg-amber-50/70 p-2.5 border border-amber-100">
+                      <div class="text-[11px] font-semibold text-amberSolar">Vốn FDI</div>
+                      <div class="text-sm sm:text-base font-extrabold text-amberSolar tabular-nums">3,8 tỷ USD</div>
+                    </div>
+                  </div>
+                </div>
+                <!-- SVG Occupancy Ring -->
+                <div class="flex sm:flex-col items-center gap-2 sm:gap-1 shrink-0">
+                  <div class="relative w-20 h-20">
+                    <svg class="w-full h-full -rotate-90" viewBox="0 0 100 100">
+                      <circle cx="50" cy="50" r="40" fill="none" stroke="#E2E8F0" stroke-width="8"></circle>
+                      <circle class="occupancy-ring" cx="50" cy="50" r="40" fill="none" stroke="#059669" stroke-width="8" stroke-linecap="round" stroke-dasharray="251.2" stroke-dashoffset="251.2" data-percent="100"></circle>
+                    </svg>
+                    <div class="absolute inset-0 flex items-center justify-center text-sm font-extrabold text-emeraldEco tabular-nums">100%</div>
+                  </div>
+                  <span class="text-[11px] font-semibold text-slate-500">Tỷ lệ lấp đầy</span>
+                </div>
+              </div>
+            </article>
+
+            <!-- Card 2: VSIP 2 Bình Dương -->
+            <article class="project-card cursor-pointer rounded-3xl bg-white border border-slate-200 p-6 shadow-sm" data-park-id="1" data-name="VSIP 2 Bình Dương" data-year="2006" data-hub-label="TPHCM (Bình Dương)" data-fdi-text="6 tỷ USD" data-fill="100">
+              <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-5">
+                <div class="flex-1 space-y-3.5">
+                  <div class="flex items-center gap-2.5">
+                    <span class="px-3 py-1 rounded-full bg-cobaltTech/10 text-cobaltTech text-xs font-bold">2006</span>
+                    <span class="text-xs font-bold uppercase tracking-wider text-emeraldEco">TPHCM (Bình Dương)</span>
+                  </div>
+                  <p class="text-sm sm:text-base text-slateDeep leading-relaxed font-medium">
+                    - VSIP 2 Bình Dương (TPHCM), khởi công năm 2006, diện tích 2.045ha, tổng vốn đầu tư 185 triệu USD, thu hút 378 doanh nghiệp, tỷ lệ lấp đầy 100%, thu hút vốn FDI 6 tỷ USD
+                  </p>
+                  <div class="grid grid-cols-3 gap-2.5 pt-1">
+                    <div class="rounded-2xl bg-slate-50 p-2.5 border border-slate-100">
+                      <div class="text-[11px] font-semibold text-slate-500">Diện tích</div>
+                      <div class="text-sm sm:text-base font-extrabold text-cobaltTech tabular-nums">2.045ha</div>
+                    </div>
+                    <div class="rounded-2xl bg-slate-50 p-2.5 border border-slate-100">
+                      <div class="text-[11px] font-semibold text-slate-500">Vốn đầu tư</div>
+                      <div class="text-sm sm:text-base font-extrabold text-slateDeep tabular-nums">185 triệu USD</div>
+                    </div>
+                    <div class="rounded-2xl bg-amber-50/70 p-2.5 border border-amber-100">
+                      <div class="text-[11px] font-semibold text-amberSolar">Vốn FDI</div>
+                      <div class="text-sm sm:text-base font-extrabold text-amberSolar tabular-nums">6 tỷ USD</div>
+                    </div>
+                  </div>
+                </div>
+                <div class="flex sm:flex-col items-center gap-2 sm:gap-1 shrink-0">
+                  <div class="relative w-20 h-20">
+                    <svg class="w-full h-full -rotate-90" viewBox="0 0 100 100">
+                      <circle cx="50" cy="50" r="40" fill="none" stroke="#E2E8F0" stroke-width="8"></circle>
+                      <circle class="occupancy-ring" cx="50" cy="50" r="40" fill="none" stroke="#059669" stroke-width="8" stroke-linecap="round" stroke-dasharray="251.2" stroke-dashoffset="251.2" data-percent="100"></circle>
+                    </svg>
+                    <div class="absolute inset-0 flex items-center justify-center text-sm font-extrabold text-emeraldEco tabular-nums">100%</div>
+                  </div>
+                  <span class="text-[11px] font-semibold text-slate-500">Tỷ lệ lấp đầy</span>
+                </div>
+              </div>
+            </article>
+
+            <!-- Card 3: VSIP Bắc Ninh 1 -->
+            <article class="project-card cursor-pointer rounded-3xl bg-white border border-slate-200 p-6 shadow-sm" data-park-id="2" data-name="VSIP Bắc Ninh 1" data-year="2007" data-hub-label="Bắc Ninh" data-fdi-text="3,1 tỷ USD" data-fill="100">
+              <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-5">
+                <div class="flex-1 space-y-3.5">
+                  <div class="flex items-center gap-2.5">
+                    <span class="px-3 py-1 rounded-full bg-cobaltTech/10 text-cobaltTech text-xs font-bold">2007</span>
+                    <span class="text-xs font-bold uppercase tracking-wider text-emeraldEco">Bắc Ninh</span>
+                  </div>
+                  <p class="text-sm sm:text-base text-slateDeep leading-relaxed font-medium">
+                    - VSIP Bắc Ninh 1 (Bắc Ninh), khởi công năm 2007, diện tích 635ha, tổng vốn đầu tư 1,17 tỷ USD, thu hút 147 doanh nghiệp, tỷ lệ lấp đầy 100%, thu hút vốn FDI 3,1 tỷ USD.
+                  </p>
+                  <div class="grid grid-cols-3 gap-2.5 pt-1">
+                    <div class="rounded-2xl bg-slate-50 p-2.5 border border-slate-100">
+                      <div class="text-[11px] font-semibold text-slate-500">Diện tích</div>
+                      <div class="text-sm sm:text-base font-extrabold text-cobaltTech tabular-nums">635ha</div>
+                    </div>
+                    <div class="rounded-2xl bg-slate-50 p-2.5 border border-slate-100">
+                      <div class="text-[11px] font-semibold text-slate-500">Vốn đầu tư</div>
+                      <div class="text-sm sm:text-base font-extrabold text-slateDeep tabular-nums">1,17 tỷ USD</div>
+                    </div>
+                    <div class="rounded-2xl bg-amber-50/70 p-2.5 border border-amber-100">
+                      <div class="text-[11px] font-semibold text-amberSolar">Vốn FDI</div>
+                      <div class="text-sm sm:text-base font-extrabold text-amberSolar tabular-nums">3,1 tỷ USD</div>
+                    </div>
+                  </div>
+                </div>
+                <div class="flex sm:flex-col items-center gap-2 sm:gap-1 shrink-0">
+                  <div class="relative w-20 h-20">
+                    <svg class="w-full h-full -rotate-90" viewBox="0 0 100 100">
+                      <circle cx="50" cy="50" r="40" fill="none" stroke="#E2E8F0" stroke-width="8"></circle>
+                      <circle class="occupancy-ring" cx="50" cy="50" r="40" fill="none" stroke="#059669" stroke-width="8" stroke-linecap="round" stroke-dasharray="251.2" stroke-dashoffset="251.2" data-percent="100"></circle>
+                    </svg>
+                    <div class="absolute inset-0 flex items-center justify-center text-sm font-extrabold text-emeraldEco tabular-nums">100%</div>
+                  </div>
+                  <span class="text-[11px] font-semibold text-slate-500">Tỷ lệ lấp đầy</span>
+                </div>
+              </div>
+            </article>
+
+            <!-- Card 4: VSIP Hải Dương (TP Hải Phòng) -->
+            <article class="project-card cursor-pointer rounded-3xl bg-white border border-slate-200 p-6 shadow-sm" data-park-id="3" data-name="VSIP Hải Dương" data-year="2015" data-hub-label="TP Hải Phòng (Hải Dương)" data-fdi-text="540 triệu USD" data-fill="100">
+              <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-5">
+                <div class="flex-1 space-y-3.5">
+                  <div class="flex items-center gap-2.5">
+                    <span class="px-3 py-1 rounded-full bg-cobaltTech/10 text-cobaltTech text-xs font-bold">2015</span>
+                    <span class="text-xs font-bold uppercase tracking-wider text-emeraldEco">TP Hải Phòng (Hải Dương)</span>
+                  </div>
+                  <p class="text-sm sm:text-base text-slateDeep leading-relaxed font-medium">
+                    - VSIP Hải Dương (TP Hải Phòng), khởi công năm 2015, diện tích 150ha, tổng vốn đầu tư 55 triệu USD, thu hút 22 doanh nghiệp, tỷ lệ lấp đầy 100%, thu hút vốn FDI 540 triệu USD
+                  </p>
+                  <div class="grid grid-cols-3 gap-2.5 pt-1">
+                    <div class="rounded-2xl bg-slate-50 p-2.5 border border-slate-100">
+                      <div class="text-[11px] font-semibold text-slate-500">Diện tích</div>
+                      <div class="text-sm sm:text-base font-extrabold text-cobaltTech tabular-nums">150ha</div>
+                    </div>
+                    <div class="rounded-2xl bg-slate-50 p-2.5 border border-slate-100">
+                      <div class="text-[11px] font-semibold text-slate-500">Vốn đầu tư</div>
+                      <div class="text-sm sm:text-base font-extrabold text-slateDeep tabular-nums">55 triệu USD</div>
+                    </div>
+                    <div class="rounded-2xl bg-amber-50/70 p-2.5 border border-amber-100">
+                      <div class="text-[11px] font-semibold text-amberSolar">Vốn FDI</div>
+                      <div class="text-sm sm:text-base font-extrabold text-amberSolar tabular-nums">540 triệu USD</div>
+                    </div>
+                  </div>
+                </div>
+                <div class="flex sm:flex-col items-center gap-2 sm:gap-1 shrink-0">
+                  <div class="relative w-20 h-20">
+                    <svg class="w-full h-full -rotate-90" viewBox="0 0 100 100">
+                      <circle cx="50" cy="50" r="40" fill="none" stroke="#E2E8F0" stroke-width="8"></circle>
+                      <circle class="occupancy-ring" cx="50" cy="50" r="40" fill="none" stroke="#059669" stroke-width="8" stroke-linecap="round" stroke-dasharray="251.2" stroke-dashoffset="251.2" data-percent="100"></circle>
+                    </svg>
+                    <div class="absolute inset-0 flex items-center justify-center text-sm font-extrabold text-emeraldEco tabular-nums">100%</div>
+                  </div>
+                  <span class="text-[11px] font-semibold text-slate-500">Tỷ lệ lấp đầy</span>
+                </div>
+              </div>
+            </article>
+
+            <!-- Card 5: VSIP Bắc Ninh 2 -->
+            <article class="project-card cursor-pointer rounded-3xl bg-white border border-slate-200 p-6 shadow-sm" data-park-id="4" data-name="VSIP Bắc Ninh 2" data-year="2019" data-hub-label="Bắc Ninh" data-fdi-text="1,2 tỷ USD" data-fill="79">
+              <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-5">
+                <div class="flex-1 space-y-3.5">
+                  <div class="flex items-center gap-2.5">
+                    <span class="px-3 py-1 rounded-full bg-cobaltTech/10 text-cobaltTech text-xs font-bold">2019</span>
+                    <span class="text-xs font-bold uppercase tracking-wider text-emeraldEco">Bắc Ninh</span>
+                  </div>
+                  <p class="text-sm sm:text-base text-slateDeep leading-relaxed font-medium">
+                    - VSIP Bắc Ninh 2 (Bắc Ninh), khởi công năm 2019, diện tích 273ha, tổng vốn đầu tư 103 triệu USD, thu hút 19 doanh nghiệp, tỷ lệ lấp đầy 79%, thu hút vốn FDO 1,2 tỷ USD.
+                  </p>
+                  <div class="grid grid-cols-3 gap-2.5 pt-1">
+                    <div class="rounded-2xl bg-slate-50 p-2.5 border border-slate-100">
+                      <div class="text-[11px] font-semibold text-slate-500">Diện tích</div>
+                      <div class="text-sm sm:text-base font-extrabold text-cobaltTech tabular-nums">273ha</div>
+                    </div>
+                    <div class="rounded-2xl bg-slate-50 p-2.5 border border-slate-100">
+                      <div class="text-[11px] font-semibold text-slate-500">Vốn đầu tư</div>
+                      <div class="text-sm sm:text-base font-extrabold text-slateDeep tabular-nums">103 triệu USD</div>
+                    </div>
+                    <div class="rounded-2xl bg-amber-50/70 p-2.5 border border-amber-100">
+                      <div class="text-[11px] font-semibold text-amberSolar">Vốn FDO</div>
+                      <div class="text-sm sm:text-base font-extrabold text-amberSolar tabular-nums">1,2 tỷ USD</div>
+                    </div>
+                  </div>
+                </div>
+                <div class="flex sm:flex-col items-center gap-2 sm:gap-1 shrink-0">
+                  <div class="relative w-20 h-20">
+                    <svg class="w-full h-full -rotate-90" viewBox="0 0 100 100">
+                      <circle cx="50" cy="50" r="40" fill="none" stroke="#E2E8F0" stroke-width="8"></circle>
+                      <circle class="occupancy-ring" cx="50" cy="50" r="40" fill="none" stroke="#0369A1" stroke-width="8" stroke-linecap="round" stroke-dasharray="251.2" stroke-dashoffset="251.2" data-percent="79"></circle>
+                    </svg>
+                    <div class="absolute inset-0 flex items-center justify-center text-sm font-extrabold text-cobaltTech tabular-nums">79%</div>
+                  </div>
+                  <span class="text-[11px] font-semibold text-slate-500">Tỷ lệ lấp đầy</span>
+                </div>
+              </div>
+            </article>
+
+            <!-- Card 6: VSIP Nghệ An 1 -->
+            <article class="project-card cursor-pointer rounded-3xl bg-white border border-slate-200 p-6 shadow-sm" data-park-id="5" data-name="VSIP Nghệ An 1" data-year="2015" data-hub-label="Nghệ An" data-fdi-text="2,1 tỷ USD" data-fill="91.74">
+              <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-5">
+                <div class="flex-1 space-y-3.5">
+                  <div class="flex items-center gap-2.5">
+                    <span class="px-3 py-1 rounded-full bg-cobaltTech/10 text-cobaltTech text-xs font-bold">2015</span>
+                    <span class="text-xs font-bold uppercase tracking-wider text-emeraldEco">Nghệ An</span>
+                  </div>
+                  <p class="text-sm sm:text-base text-slateDeep leading-relaxed font-medium">
+                    - VSIP Nghệ An 1 (Nghệ An), khởi công năm 2015, diện tích 367,6ha, tổng vốn đầu tư 279,91 triệu USD, thu hút 58 doanh nghiệp, tỷ lệ lấp đầy 91,74%, thu hút vốn FDI 2,1 tỷ USD.
+                  </p>
+                  <div class="grid grid-cols-3 gap-2.5 pt-1">
+                    <div class="rounded-2xl bg-slate-50 p-2.5 border border-slate-100">
+                      <div class="text-[11px] font-semibold text-slate-500">Diện tích</div>
+                      <div class="text-sm sm:text-base font-extrabold text-cobaltTech tabular-nums">367,6ha</div>
+                    </div>
+                    <div class="rounded-2xl bg-slate-50 p-2.5 border border-slate-100">
+                      <div class="text-[11px] font-semibold text-slate-500">Vốn đầu tư</div>
+                      <div class="text-sm sm:text-base font-extrabold text-slateDeep tabular-nums">279,91 triệu USD</div>
+                    </div>
+                    <div class="rounded-2xl bg-amber-50/70 p-2.5 border border-amber-100">
+                      <div class="text-[11px] font-semibold text-amberSolar">Vốn FDI</div>
+                      <div class="text-sm sm:text-base font-extrabold text-amberSolar tabular-nums">2,1 tỷ USD</div>
+                    </div>
+                  </div>
+                </div>
+                <div class="flex sm:flex-col items-center gap-2 sm:gap-1 shrink-0">
+                  <div class="relative w-20 h-20">
+                    <svg class="w-full h-full -rotate-90" viewBox="0 0 100 100">
+                      <circle cx="50" cy="50" r="40" fill="none" stroke="#E2E8F0" stroke-width="8"></circle>
+                      <circle class="occupancy-ring" cx="50" cy="50" r="40" fill="none" stroke="#059669" stroke-width="8" stroke-linecap="round" stroke-dasharray="251.2" stroke-dashoffset="251.2" data-percent="91.74"></circle>
+                    </svg>
+                    <div class="absolute inset-0 flex items-center justify-center text-xs font-extrabold text-emeraldEco tabular-nums">91,74%</div>
+                  </div>
+                  <span class="text-[11px] font-semibold text-slate-500">Tỷ lệ lấp đầy</span>
+                </div>
+              </div>
+            </article>
+
+            <!-- Card 7: VSIP Quảng Ngãi 1 -->
+            <article class="project-card cursor-pointer rounded-3xl bg-white border border-slate-200 p-6 shadow-sm" data-park-id="6" data-name="VSIP Quảng Ngãi 1" data-year="2012" data-hub-label="Quảng Ngãi" data-fdi-text="1,4 tỷ USD" data-fill="80">
+              <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-5">
+                <div class="flex-1 space-y-3.5">
+                  <div class="flex items-center gap-2.5">
+                    <span class="px-3 py-1 rounded-full bg-cobaltTech/10 text-cobaltTech text-xs font-bold">2012</span>
+                    <span class="text-xs font-bold uppercase tracking-wider text-emeraldEco">Quảng Ngãi</span>
+                  </div>
+                  <p class="text-sm sm:text-base text-slateDeep leading-relaxed font-medium">
+                    - VSIP Quảng Ngãi 1 (Quảng Ngãi) khởi công năm 2012, diện tích 559ha, tổng vốn đầu tư 111,4 triệu  USD, thu hút 45 doanh nghiệp, tỷ lệ lấp đầy 80%, thu hút vốn FDI 1,4 tỷ USD.
+                  </p>
+                  <div class="grid grid-cols-3 gap-2.5 pt-1">
+                    <div class="rounded-2xl bg-slate-50 p-2.5 border border-slate-100">
+                      <div class="text-[11px] font-semibold text-slate-500">Diện tích</div>
+                      <div class="text-sm sm:text-base font-extrabold text-cobaltTech tabular-nums">559ha</div>
+                    </div>
+                    <div class="rounded-2xl bg-slate-50 p-2.5 border border-slate-100">
+                      <div class="text-[11px] font-semibold text-slate-500">Vốn đầu tư</div>
+                      <div class="text-sm sm:text-base font-extrabold text-slateDeep tabular-nums">111,4 triệu USD</div>
+                    </div>
+                    <div class="rounded-2xl bg-amber-50/70 p-2.5 border border-amber-100">
+                      <div class="text-[11px] font-semibold text-amberSolar">Vốn FDI</div>
+                      <div class="text-sm sm:text-base font-extrabold text-amberSolar tabular-nums">1,4 tỷ USD</div>
+                    </div>
+                  </div>
+                </div>
+                <div class="flex sm:flex-col items-center gap-2 sm:gap-1 shrink-0">
+                  <div class="relative w-20 h-20">
+                    <svg class="w-full h-full -rotate-90" viewBox="0 0 100 100">
+                      <circle cx="50" cy="50" r="40" fill="none" stroke="#E2E8F0" stroke-width="8"></circle>
+                      <circle class="occupancy-ring" cx="50" cy="50" r="40" fill="none" stroke="#0369A1" stroke-width="8" stroke-linecap="round" stroke-dasharray="251.2" stroke-dashoffset="251.2" data-percent="80"></circle>
+                    </svg>
+                    <div class="absolute inset-0 flex items-center justify-center text-sm font-extrabold text-cobaltTech tabular-nums">80%</div>
+                  </div>
+                  <span class="text-[11px] font-semibold text-slate-500">Tỷ lệ lấp đầy</span>
+                </div>
+              </div>
+            </article>
+
+          </div>
+
+          <!-- CỘT PHẢI: Khung Trình Chiếu Hình Ảnh Tương Thích (Sticky) -->
+          <div class="lg:sticky lg:top-24 order-1 lg:order-2">
+            <div id="park-showcase-card" class="rounded-3xl shadow-xl overflow-hidden bg-white border border-slate-200">
+              <!-- Showcase Header Info (Location Only) -->
+              <div class="flex items-center gap-2.5 px-5 py-4 border-b border-slate-100 bg-gradient-to-r from-iceblue/60 via-white to-icemint/60">
+                <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" class="text-emeraldEco shrink-0" aria-hidden="true"><path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0"></path><circle cx="12" cy="10" r="3"></circle></svg>
+                <h3 id="showcase-loc" class="text-base sm:text-lg font-extrabold text-slateDeep truncate">TPHCM (Bình Dương)</h3>
+              </div>
+
+              <!-- 16:10 Image Stage with Fade + Scale Transition -->
+              <div class="relative aspect-[16/10] bg-slate-100 overflow-hidden">
+                <img id="showcase-img" src="/assets/aistudio/vsip_1_binh_duong_860dc9a1.webp" alt="VSIP 1 Bình Dương" class="w-full h-full object-cover object-center transition-all duration-500 ease-out" style="opacity: 1; transform: scale(1);">
+
+                <!-- Prev / Next Controls -->
+                <button type="button" id="showcase-prev" class="absolute left-3 top-1/2 -translate-y-1/2 w-10 h-10 rounded-full bg-white/90 text-slateDeep shadow-md flex items-center justify-center hover:bg-white hover:scale-105 transition-all" aria-label="Ảnh trước">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="m15 18-6-6 6-6"></path></svg>
+                </button>
+                <button type="button" id="showcase-next" class="absolute right-3 top-1/2 -translate-y-1/2 w-10 h-10 rounded-full bg-white/90 text-slateDeep shadow-md flex items-center justify-center hover:bg-white hover:scale-105 transition-all" aria-label="Ảnh sau">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 18 6-6-6-6"></path></svg>
+                </button>
+
+                <!-- Slide Counter Badge -->
+                <div id="showcase-counter" class="absolute top-3 right-3 px-2.5 py-1 rounded-full bg-slate-900/65 text-white text-xs font-bold backdrop-blur-sm tabular-nums">1 / 5</div>
+
+                <!-- Indicator Dots -->
+                <div id="showcase-dots" class="absolute bottom-3 left-1/2 -translate-x-1/2 flex gap-1.5 bg-white/85 backdrop-blur-sm px-3 py-1.5 rounded-full shadow-sm"><button type="button" class="w-2.5 h-2.5 rounded-full transition-all bg-emeraldEco scale-110" data-slide-dot="0" aria-label="Ảnh 1"></button><button type="button" class="w-2.5 h-2.5 rounded-full transition-all bg-slate-300 hover:bg-slate-400" data-slide-dot="1" aria-label="Ảnh 2"></button><button type="button" class="w-2.5 h-2.5 rounded-full transition-all bg-slate-300 hover:bg-slate-400" data-slide-dot="2" aria-label="Ảnh 3"></button><button type="button" class="w-2.5 h-2.5 rounded-full transition-all bg-slate-300 hover:bg-slate-400" data-slide-dot="3" aria-label="Ảnh 4"></button><button type="button" class="w-2.5 h-2.5 rounded-full transition-all bg-slate-300 hover:bg-slate-400" data-slide-dot="4" aria-label="Ảnh 5"></button></div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- =================================================================== -->
+    <!-- PHÂN ĐOẠN 5: CHUYỂN MÌNH SANG GIAI ĐOẠN VSIP 2.0                    -->
+    <!-- =================================================================== -->
+    <section id="sec-vsip2" class="relative py-20 lg:py-28 border-t border-emeraldEco/15 overflow-hidden" style="background: linear-gradient(180deg, #ECFDF5 0%, #F0F9FF 48%, #FFFFFF 100%);">
+      <!-- Subtle Architectural Coordinate Grid Overlay -->
+      <div class="pointer-events-none absolute inset-0 opacity-60" style="background-image: linear-gradient(to right, rgba(3, 105, 161, 0.045) 1px, transparent 1px), linear-gradient(to bottom, rgba(5, 150, 105, 0.045) 1px, transparent 1px); background-size: 64px 64px;" aria-hidden="true"></div>
+
+      <!-- Background Watermark "2.0" -->
+      
+
+      <div class="watermark-parallax absolute top-6 -right-8 text-[200px] lg:text-[300px] watermark-stroke-emerald opacity-55 pointer-events-none select-none" data-speed="-120" aria-hidden="true">
+        2.0
+      </div><div class="max-w-7xl mx-auto px-5 sm:px-8 lg:px-14 relative z-10 space-y-16 lg:space-y-20">
+
+        <!-- 1. MỞ ĐẦU ẤN TƯỢNG (STATEMENT HEADER) -->
+        <div class="relative">
+          <div class="max-w-4xl space-y-5 relative z-10">
+            <h2 class="text-3xl md:text-5xl font-extrabold text-slateDeep tracking-tight leading-[1.15] text-balance">
+              Chuyển mình sang giai đoạn <span class="bg-gradient-to-r from-[#0369A1] to-[#059669] bg-clip-text text-transparent">VSIP 2.0</span>
+            </h2>
+            <p class="text-base sm:text-xl text-slate-700 leading-relaxed text-pretty max-w-2xl">
+              Trong giai đoạn mới, VSIP hướng tới phát triển xanh, thông minh, bền vững, gắn với đổi mới sáng tạo và công nghệ cao.
+            </p>
+          </div>
+        </div>
+
+        <!-- 2. CỤM NGÀNH CÔNG NGHỆ CAO (BENTO TECH STRIP TƯƠNG TÁC) -->
+        <div class="space-y-0">
+          <!-- Tầng trên: Đoạn văn + Dải 5 thẻ công nghệ lớn -->
+          <div class="space-y-6">
+            <p class="text-base sm:text-lg text-slateDeep leading-relaxed text-pretty max-w-4xl font-medium">
+              Theo định hướng, VSIP tập trung thu hút các ngành công nghiệp có hàm lượng công nghệ và giá trị gia tăng cao như bán dẫn, điện tử, cơ khí chính xác, thiết bị y tế, vật liệu tiên tiến
+            </p>
+
+            <div class="grid grid-cols-2 md:grid-cols-5 gap-4">
+              <!-- Card 1: Bán dẫn -->
+              <div class="group rounded-2xl bg-white/80 backdrop-blur-md border border-sky-200/80 hover:border-[#0369A1] p-5 shadow-sm hover:shadow-[0_14px_30px_-10px_rgba(3,105,161,0.22)] transition-all duration-300 hover:-translate-y-1.5 flex flex-col items-start gap-4">
+                <div class="w-12 h-12 rounded-xl bg-sky-50 border border-sky-100 flex items-center justify-center text-[#0369A1] group-hover:scale-110 transition-transform duration-300">
+                  <svg viewBox="0 0 36 36" class="w-8 h-8" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <rect x="9" y="9" width="18" height="18" rx="3" fill="#EFF6FF"></rect>
+                    <rect x="13.5" y="13.5" width="9" height="9" rx="1.5" fill="#0369A1" fill-opacity="0.18"></rect>
+                    <path d="M14 4v5M22 4v5M14 27v5M22 27v5M4 14h5M4 22h5M27 14h5M27 22h5"></path>
+                  </svg>
+                </div>
+                <div class="text-sm sm:text-base font-extrabold text-slateDeep group-hover:text-[#0369A1] transition-colors">bán dẫn</div>
+              </div>
+
+              <!-- Card 2: Điện tử -->
+              <div class="group rounded-2xl bg-white/80 backdrop-blur-md border border-emerald-200/80 hover:border-[#059669] p-5 shadow-sm hover:shadow-[0_14px_30px_-10px_rgba(5,150,105,0.22)] transition-all duration-300 hover:-translate-y-1.5 flex flex-col items-start gap-4">
+                <div class="w-12 h-12 rounded-xl bg-emerald-50 border border-emerald-100 flex items-center justify-center text-[#059669] group-hover:scale-110 transition-transform duration-300">
+                  <svg viewBox="0 0 36 36" class="w-8 h-8" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <rect x="5" y="5" width="26" height="26" rx="4" fill="#ECFDF5"></rect>
+                    <circle cx="13" cy="13" r="2.5"></circle>
+                    <circle cx="23" cy="23" r="2.5"></circle>
+                    <path d="M15.5 13H22v6M20.5 23H14v-6"></path>
+                    <path d="M23 10v3M13 23v3"></path>
+                  </svg>
+                </div>
+                <div class="text-sm sm:text-base font-extrabold text-slateDeep group-hover:text-[#059669] transition-colors">điện tử</div>
+              </div>
+
+              <!-- Card 3: Cơ khí chính xác -->
+              <div class="group rounded-2xl bg-white/80 backdrop-blur-md border border-slate-200/90 hover:border-[#0284C7] p-5 shadow-sm hover:shadow-[0_14px_30px_-10px_rgba(2,132,199,0.22)] transition-all duration-300 hover:-translate-y-1.5 flex flex-col items-start gap-4">
+                <div class="w-12 h-12 rounded-xl bg-slate-50 border border-slate-200 flex items-center justify-center text-[#0284C7] group-hover:scale-110 transition-transform duration-300">
+                  <svg viewBox="0 0 36 36" class="w-8 h-8" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <circle cx="18" cy="18" r="10" fill="#F0F9FF"></circle>
+                    <circle cx="18" cy="18" r="4"></circle>
+                    <path d="M18 4v4M18 28v4M4 18h4M28 18h4M8.1 8.1l2.8 2.8M25.1 25.1l2.8 2.8M27.9 8.1l-2.8 2.8M10.9 25.1l-2.8 2.8"></path>
+                  </svg>
+                </div>
+                <div class="text-sm sm:text-base font-extrabold text-slateDeep group-hover:text-[#0284C7] transition-colors">cơ khí chính xác</div>
+              </div>
+
+              <!-- Card 4: Thiết bị y tế -->
+              <div class="group rounded-2xl bg-white/80 backdrop-blur-md border border-teal-200/80 hover:border-[#0D9488] p-5 shadow-sm hover:shadow-[0_14px_30px_-10px_rgba(13,148,136,0.22)] transition-all duration-300 hover:-translate-y-1.5 flex flex-col items-start gap-4">
+                <div class="w-12 h-12 rounded-xl bg-teal-50 border border-teal-100 flex items-center justify-center text-[#0D9488] group-hover:scale-110 transition-transform duration-300">
+                  <svg viewBox="0 0 36 36" class="w-8 h-8" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <rect x="6" y="8" width="24" height="20" rx="4" fill="#F0FDFA"></rect>
+                    <path d="M9 18h4.5l2.5-5 3.5 10 2.5-5H27"></path>
+                  </svg>
+                </div>
+                <div class="text-sm sm:text-base font-extrabold text-slateDeep group-hover:text-[#0D9488] transition-colors">thiết bị y tế</div>
+              </div>
+
+              <!-- Card 5: Vật liệu tiên tiến -->
+              <div class="col-span-2 md:col-span-1 group rounded-2xl bg-white/80 backdrop-blur-md border border-amber-200/80 hover:border-[#D97706] p-5 shadow-sm hover:shadow-[0_14px_30px_-10px_rgba(217,119,6,0.22)] transition-all duration-300 hover:-translate-y-1.5 flex flex-col items-start gap-4">
+                <div class="w-12 h-12 rounded-xl bg-amber-50 border border-amber-100 flex items-center justify-center text-[#D97706] group-hover:scale-110 transition-transform duration-300">
+                  <svg viewBox="0 0 36 36" class="w-8 h-8" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <polygon points="18,5 28,11 28,23 18,29 8,23 8,11" fill="#FFFBEB"></polygon>
+                    <circle cx="18" cy="17" r="3" fill="#D97706" fill-opacity="0.25"></circle>
+                    <path d="M18 5v9M28 23l-7.5-4.5M8 23l7.5-4.5"></path>
+                  </svg>
+                </div>
+                <div class="text-sm sm:text-base font-extrabold text-slateDeep group-hover:text-[#D97706] transition-colors">vật liệu tiên tiến</div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Glowing SVG Circuit Conduit Linking Tier 1 & Tier 2 -->
+          <div class="flex justify-center py-1 pointer-events-none" aria-hidden="true">
+            <svg viewBox="0 0 400 44" class="w-full max-w-md h-11">
+              <defs>
+                <linearGradient id="circuitLinkGrad" x1="0" y1="0" x2="1" y2="0">
+                  <stop offset="0%" stop-color="#0369A1"></stop>
+                  <stop offset="50%" stop-color="#059669"></stop>
+                  <stop offset="100%" stop-color="#D97706"></stop>
+                </linearGradient>
+              </defs>
+              <path d="M60,4 L60,18 Q60,24 66,24 L194,24 Q200,24 200,30 L200,42" fill="none" stroke="url(#circuitLinkGrad)" stroke-width="2" stroke-dasharray="6 4" opacity="0.65">
+                <animate attributeName="stroke-dashoffset" from="0" to="-20" dur="1.8s" repeatCount="indefinite"></animate>
+              </path>
+              <path d="M340,4 L340,18 Q340,24 334,24 L206,24 Q200,24 200,30 L200,42" fill="none" stroke="url(#circuitLinkGrad)" stroke-width="2" stroke-dasharray="6 4" opacity="0.65">
+                <animate attributeName="stroke-dashoffset" from="0" to="-20" dur="1.8s" repeatCount="indefinite"></animate>
+              </path>
+              <circle cx="200" cy="24" r="4" fill="#059669"></circle>
+            </svg>
+          </div>
+
+          <!-- Tầng dưới: Thanh nhấn sáng có viền trái chuyển sắc + mũi tên mạch dẫn -->
+          <div class="relative rounded-2xl bg-white/90 backdrop-blur-md border border-slate-200/80 shadow-sm overflow-hidden">
+            <div class="absolute left-0 top-0 bottom-0 w-1.5 bg-gradient-to-b from-[#0369A1] to-[#059669]" aria-hidden="true"></div>
+            <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 px-6 py-5 pl-7">
+              <p class="text-base sm:text-lg text-slateDeep font-semibold leading-relaxed text-pretty">
+                Thúc đẩy công nghiệp hỗ trợ để doanh nghiệp Việt Nam tham gia sâu vào chuỗi giá trị quốc tế.
+              </p>
+              <div class="hidden sm:flex items-center gap-2 shrink-0 text-[#059669]" aria-hidden="true">
+                
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- 3. CỤM HẠ TẦNG SỐ & SINH THÁI (58% TRÁI SVG ISOMETRIC + TOGGLE / 42% PHẢI NỘI DUNG) -->
+        <div class="grid grid-cols-1 lg:grid-cols-[58fr_42fr] gap-8 lg:gap-10 items-center">
+          <!-- Left (58%): Interactive Isometric SVG + 3-Mode Layer Toggle -->
+          <div class="order-2 lg:order-1">
+            <div class="rounded-3xl bg-white/95 border border-emeraldEco/20 p-4 sm:p-6 shadow-md overflow-hidden">
+              <!-- Interactive 3-Mode Toggle Bar -->
+              <div class="flex flex-wrap items-center gap-2 mb-4 pb-3 border-b border-slate-100" role="tablist" aria-label="Chế độ xem hạ tầng">
+                <button type="button" class="iso-mode-btn px-3.5 py-1.5 rounded-full text-xs font-bold transition-all bg-[#0369A1] text-white shadow-sm" data-iso-mode="all">
+                  Tất cả
+                </button>
+                <button type="button" class="iso-mode-btn px-3.5 py-1.5 rounded-full text-xs font-bold transition-all bg-slate-100 text-slate-600 hover:bg-sky-50 hover:text-[#0369A1]" data-iso-mode="digital">
+                  Công nghệ số (AI · IoT · Robot)
+                </button>
+                <button type="button" class="iso-mode-btn px-3.5 py-1.5 rounded-full text-xs font-bold transition-all bg-slate-100 text-slate-600 hover:bg-emerald-50 hover:text-[#059669]" data-iso-mode="eco">
+                  Sinh thái xanh (Tuần hoàn · Năng lượng)
+                </button>
+              </div>
+
+              <svg id="isometric-eco-svg" viewBox="0 0 680 440" class="w-full h-auto" role="img" aria-label="Mô hình khu công nghiệp sinh thái thông minh VSIP 2.0">
+                <defs>
+                  <linearGradient id="isoPlatform" x1="0" y1="0" x2="1" y2="1">
+                    <stop offset="0%" stop-color="#ECFDF5"></stop>
+                    <stop offset="100%" stop-color="#EFF6FF"></stop>
+                  </linearGradient>
+                  <linearGradient id="solarPanel" x1="0" y1="0" x2="1" y2="1">
+                    <stop offset="0%" stop-color="#0369A1"></stop>
+                    <stop offset="100%" stop-color="#0284C7"></stop>
+                  </linearGradient>
+                  <linearGradient id="solarGlint" x1="0" y1="0" x2="1" y2="0">
+                    <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0"></stop>
+                    <stop offset="50%" stop-color="#FFFFFF" stop-opacity="0.45"></stop>
+                    <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"></stop>
+                  </linearGradient>
+                  <path id="smartGridPath1" d="M165,245 L330,328 L495,245"></path>
+                  <path id="smartGridPath2" d="M165,275 L330,192 L495,275"></path>
+                </defs>
+
+                <!-- Base Layer: Multi-Tier Isometric Eco Platform -->
+                <g id="iso-layer-base" class="iso-layer transition-opacity duration-500">
+                  <polygon points="340,408 42,258 340,108 638,258" fill="url(#isoPlatform)" stroke="#059669" stroke-width="2"></polygon>
+                  <polygon points="42,258 340,408 340,426 42,276" fill="#A7F3D0" stroke="#059669" stroke-width="1.5"></polygon>
+                  <polygon points="638,258 340,408 340,426 638,276" fill="#BFDBFE" stroke="#0369A1" stroke-width="1.5"></polygon>
+                  <!-- Smart Grid Roads -->
+                  <path d="M140,208 L540,308 M140,308 L540,208" stroke="#94A3B8" stroke-width="1.5" stroke-dasharray="6 5" opacity="0.45"></path>
+                </g>
+
+                <!-- Eco Layer: Wind Turbines, Solar Roofs, Circular Water & Greenery -->
+                <g id="iso-layer-eco" class="iso-layer transition-opacity duration-500">
+                  <!-- Circular Economy Eco-Water Loop -->
+                  <ellipse cx="340" cy="336" rx="52" ry="24" fill="#D1FAE5" stroke="#059669" stroke-width="1.6" stroke-dasharray="5 4"></ellipse>
+                  <path d="M312,336 A28,12 0 1,1 368,336" fill="none" stroke="#059669" stroke-width="2" stroke-linecap="round"></path>
+
+                  <!-- Solar Roof Annex Building (Left-Front) -->
+                  <polygon points="150,278 215,310 215,270 150,238" fill="#FFFFFF" stroke="#059669" stroke-width="1.8"></polygon>
+                  <polygon points="215,310 278,278 278,238 215,270" fill="#ECFDF5" stroke="#059669" stroke-width="1.8"></polygon>
+                  <polygon points="150,238 215,206 278,238 215,270" fill="url(#solarPanel)" stroke="#059669" stroke-width="1.8"></polygon>
+
+                  <!-- Wind Turbine 1 (Left) -->
+                  <line x1="115" y1="248" x2="115" y2="145" stroke="#059669" stroke-width="3"></line>
+                  <g class="orbit-cw" style="transform-origin: 115px 145px;">
+                    <path d="M115,145 L97,118 M115,145 L144,150 M115,145 L104,173" stroke="#059669" stroke-width="2.6" stroke-linecap="round"></path>
+                  </g>
+                  <circle cx="115" cy="145" r="4" fill="#D97706"></circle>
+
+                  <!-- Wind Turbine 2 (Center-Right Back) -->
+                  <line x1="485" y1="210" x2="485" y2="118" stroke="#059669" stroke-width="2.8"></line>
+                  <g class="orbit-ccw" style="transform-origin: 485px 118px;">
+                    <path d="M485,118 L469,94 M485,118 L511,122 M485,118 L475,143" stroke="#059669" stroke-width="2.4" stroke-linecap="round"></path>
+                  </g>
+                  <circle cx="485" cy="118" r="3.8" fill="#D97706"></circle>
+
+                  <!-- Wind Turbine 3 (Right-Front) -->
+                  <line x1="555" y1="258" x2="555" y2="174" stroke="#059669" stroke-width="2.5"></line>
+                  <g class="orbit-cw" style="transform-origin: 555px 174px;">
+                    <path d="M555,174 L541,152 M555,174 L579,178 M555,174 L546,197" stroke="#059669" stroke-width="2.2" stroke-linecap="round"></path>
+                  </g>
+                  <circle cx="555" cy="174" r="3.5" fill="#D97706"></circle>
+
+                  <!-- Eco Greenery Clusters -->
+                  <g>
+                    <circle cx="95" cy="264" r="13" fill="#10B981" opacity="0.88"></circle>
+                    <circle cx="112" cy="272" r="10" fill="#059669" opacity="0.9"></circle>
+                    <circle cx="290" cy="348" r="12" fill="#10B981" opacity="0.85"></circle>
+                    <circle cx="445" cy="316" r="14" fill="#10B981" opacity="0.88"></circle>
+                    <circle cx="464" cy="308" r="11" fill="#059669" opacity="0.9"></circle>
+                    <circle cx="576" cy="266" r="12" fill="#10B981" opacity="0.85"></circle>
+                  </g>
+                </g>
+
+                <!-- Digital Layer: Smart Factory, Robotic Arm, Smart Grid & Digital Twin Wireframe -->
+                <g id="iso-layer-digital" class="iso-layer transition-opacity duration-500">
+                  <!-- Smart Factory Main Hall -->
+                  <polygon points="245,260 340,308 340,235 245,187" fill="#FFFFFF" stroke="#0369A1" stroke-width="2"></polygon>
+                  <polygon points="340,308 435,260 435,187 340,235" fill="#E0F2FE" stroke="#0369A1" stroke-width="2"></polygon>
+                  <polygon points="245,187 340,139 435,187 340,235" fill="url(#solarPanel)" stroke="#0369A1" stroke-width="2"></polygon>
+                  <!-- Solar Roof Grid Lines -->
+                  <line x1="277" y1="171" x2="372" y2="219" stroke="#BAE6FD" stroke-width="1.2"></line>
+                  <line x1="309" y1="155" x2="404" y2="203" stroke="#BAE6FD" stroke-width="1.2"></line>
+                  <line x1="277" y1="203" x2="372" y2="155" stroke="#BAE6FD" stroke-width="1.2"></line>
+                  <line x1="309" y1="219" x2="404" y2="171" stroke="#BAE6FD" stroke-width="1.2"></line>
+                  <!-- Animated Light Sweep Across Solar Roof -->
+                  <polygon points="245,187 340,139 435,187 340,235" fill="url(#solarGlint)">
+                    <animate attributeName="opacity" values="0.15;0.7;0.15" dur="3.5s" repeatCount="indefinite"></animate>
+                  </polygon>
+
+                  <!-- Animated Robotic Arm -->
+                  <g stroke="#D97706" stroke-width="3" fill="none" stroke-linecap="round">
+                    <circle cx="312" cy="234" r="3" fill="#D97706"></circle>
+                  </g>
+
+                  <!-- Smart Grid Energy & Data Conduits with Animated Particles -->
+                  <use href="#smartGridPath1" fill="none" stroke="#0369A1" stroke-width="2" stroke-dasharray="6 5" opacity="0.65">
+                    <animate attributeName="stroke-dashoffset" from="0" to="-44" dur="2s" repeatCount="indefinite"></animate>
+                  </use>
+                  <use href="#smartGridPath2" fill="none" stroke="#059669" stroke-width="2" stroke-dasharray="6 5" opacity="0.65">
+                    <animate attributeName="stroke-dashoffset" from="0" to="44" dur="2.2s" repeatCount="indefinite"></animate>
+                  </use>
+                  <circle r="4.5" fill="#0369A1">
+                    <animateMotion dur="3.6s" repeatCount="indefinite"><mpath href="#smartGridPath1"></mpath></animateMotion>
+                  </circle>
+                  <circle r="4" fill="#D97706">
+                    <animateMotion dur="4s" repeatCount="indefinite"><mpath href="#smartGridPath2"></mpath></animateMotion>
+                  </circle>
+
+                  <!-- Floating Digital Twin Wireframe Cube Above Factory -->
+                  <g transform="translate(340, 74)">
+                    <g>
+                      <polygon points="0,-32 46,-10 0,12 -46,-10" fill="#EFF6FF" fill-opacity="0.45" stroke="#0369A1" stroke-width="1.6" stroke-dasharray="4 3"></polygon>
+                      <polygon points="-46,-10 0,12 0,44 -46,22" fill="none" stroke="#0369A1" stroke-width="1.4" stroke-dasharray="4 3"></polygon>
+                      <polygon points="46,-10 0,12 0,44 46,22" fill="none" stroke="#059669" stroke-width="1.4" stroke-dasharray="4 3"></polygon>
+                      <animateTransform attributeName="transform" type="translate" values="0,0; 0,-6; 0,0" dur="4s" repeatCount="indefinite"></animateTransform>
+                    </g>
+                    <!-- AI · IoT Badge -->
+                    <text x="0" y="-34" text-anchor="middle" fill="#FFFFFF" font-size="10.5" font-weight="800" font-family="&#39;Plus Jakarta Sans&#39;, sans-serif">AI · IoT · Twin</text>
+                  </g>
+                </g>
+              </svg>
+            </div>
+          </div>
+
+          <!-- Right (42%): Verbatim Narrative with Highlighted Tech/Eco Keywords -->
+          <div class="order-1 lg:order-2 space-y-5">
+            <p class="text-base sm:text-lg text-slateDeep leading-relaxed text-pretty">
+              Các khu công nghiệp thế hệ mới sẽ ứng dụng mạnh mẽ <strong class="font-extrabold text-[#0369A1]">AI</strong>, <strong class="font-extrabold text-[#0369A1]">Internet vạn vật (IoT)</strong>, <strong class="font-extrabold text-[#0369A1]">robot</strong>, <strong class="font-extrabold text-[#0369A1]">công nghệ bản sao số</strong> và <strong class="font-extrabold text-[#0369A1]">nền tảng quản trị dữ liệu</strong> vào vận hành; song song với việc phát triển <strong class="font-extrabold text-[#059669]">khu công nghiệp sinh thái</strong>, <strong class="font-extrabold text-[#059669]">kinh tế tuần hoàn</strong> và tích hợp <strong class="font-extrabold text-[#059669]">lưới điện thông minh</strong>, <strong class="font-extrabold text-[#059669]">năng lượng tái tạo</strong>.
+            </p>
+          </div>
+        </div>
+
+        <!-- 4. BỘ SƯU TẬP ẢNH THỰC TẾ VSIP 3 & NĂNG LƯỢNG XANH (12-COLUMN MAGAZINE MOSAIC) -->
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-12 gap-4">
+          <!-- Row 1: 2 Large 16:10 Photos (6 cols each on desktop) -->
+          <div class="clip-reveal sm:col-span-1 lg:col-span-6 rounded-3xl overflow-hidden border border-emeraldEco/20 shadow-sm aspect-[16/10] bg-white is-revealed">
+            <img src="/assets/aistudio/Khu_c_ng_nghi_p_VSIP_3_ph_t_tri_n_theo_h__ng_xanh__th_ng_minh_568d3b7c.jpg" alt="KCN VSIP 3 xanh thông minh" loading="lazy" class="w-full h-full object-cover object-center hover:scale-105 transition-transform duration-700">
+          </div>
+          <div class="clip-reveal sm:col-span-1 lg:col-span-6 rounded-3xl overflow-hidden border border-cobaltTech/20 shadow-sm aspect-[16/10] bg-white is-revealed">
+            <img src="public/assets/aistudio/Di_n_m_o_khu_c_ng_nghi_p_VSIP_1_sau_30_n_m__i_v_o_ho_t___ng_1e26f53c.jpg" alt="VSIP 3 Bình Cơ" loading="lazy" class="w-full h-full object-cover object-center hover:scale-105 transition-transform duration-700">
+          </div>
+        </div>
+
+        <!-- 5. HỆ SINH THÁI 4 CỰC & BƯỚC CHUYỂN CHIẾN LƯỢC (ORBITAL HUB TÔNG SÁNG) -->
+        <div class="rounded-3xl bg-white/85 backdrop-blur-md border border-cobaltTech/15 p-6 sm:p-10 shadow-sm">
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
+            <!-- Left: Verbatim Paragraph + Strategic Shift Arrow Graphic -->
+            <div class="lg:col-span-6 space-y-6">
+              <p class="text-base sm:text-lg text-slateDeep leading-relaxed text-pretty">
+                VSIP 2.0 nâng tầm mô hình công nghiệp – đô thị – dịch vụ thành hệ sinh thái tích hợp toàn diện “Làm việc – Sinh sống – Học tập – Giải trí”, đánh dấu bước chuyển chiến lược từ thu hút đầu tư dựa trên lợi thế chi phí sang thu hút đầu tư bằng năng lực công nghệ và chất lượng nguồn nhân lực.
+              </p>
+
+              <!-- Strategic Shift Comparison Bar -->
+              <div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-3 pt-2">
+                <div class="px-4 py-3 rounded-2xl bg-slate-100 border border-slate-200 text-xs sm:text-sm font-semibold text-slate-600 text-center">
+                  Lợi thế chi phí
+                </div>
+                <div class="flex items-center justify-center text-[#059669] shrink-0" aria-hidden="true">
+                  <svg viewBox="0 0 32 24" class="w-7 h-5 rotate-90 sm:rotate-0" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M2 12h24M20 6l6 6-6 6"></path>
+                  </svg>
+                </div>
+                <div class="flex-1 px-4 py-3 rounded-2xl bg-gradient-to-r from-[#EFF6FF] to-[#ECFDF5] border border-[#059669]/30 text-xs sm:text-sm font-extrabold text-[#0369A1] text-center shadow-sm">
+                  Năng lực công nghệ &amp; Chất lượng nguồn nhân lực
+                </div>
+              </div>
+            </div>
+
+            <!-- Right: Light-Toned Interactive 4-Pole Orbital Hub -->
+            <div class="lg:col-span-6 flex justify-center">
+              <div class="relative w-full max-w-[380px] aspect-square select-none">
+                <!-- Background Orbital SVG (Light & Glowing) -->
+                <svg id="ecosystem-wheel-svg" viewBox="0 0 380 380" class="w-full h-full" role="img" aria-label="Hệ sinh thái Làm việc - Sinh sống - Học tập - Giải trí">
+                  <defs>
+                    <linearGradient id="hubCoreGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                      <stop offset="0%" stop-color="#0369A1"></stop>
+                      <stop offset="100%" stop-color="#059669"></stop>
+                    </linearGradient>
+                  </defs>
+                  <!-- Rotating Dashed Outer Orbit -->
+                  <g class="orbit-cw">
+                    <circle cx="190" cy="190" r="142" fill="none" stroke="#0369A1" stroke-width="1.5" stroke-dasharray="7 7" opacity="0.32"></circle>
+                    <circle cx="190" cy="48" r="4" fill="#0369A1" opacity="0.6"></circle>
+                    <circle cx="332" cy="190" r="4" fill="#059669" opacity="0.6"></circle>
+                  </g>
+                  <circle cx="190" cy="190" r="102" fill="none" stroke="#059669" stroke-width="1.5" opacity="0.22"></circle>
+
+                  <!-- Interactive Connector Lines to 4 Poles -->
+                  <line id="eco-line-top" x1="190" y1="190" x2="190" y2="54" stroke="#CBD5E1" stroke-width="2" class="transition-all duration-300"></line>
+                  <line id="eco-line-right" x1="190" y1="190" x2="326" y2="190" stroke="#CBD5E1" stroke-width="2" class="transition-all duration-300"></line>
+                  <line id="eco-line-bottom" x1="190" y1="190" x2="190" y2="326" stroke="#CBD5E1" stroke-width="2" class="transition-all duration-300"></line>
+                  <line id="eco-line-left" x1="190" y1="190" x2="54" y2="190" stroke="#CBD5E1" stroke-width="2" class="transition-all duration-300"></line>
+                </svg>
+
+                <!-- Bright Frosted-Glass Core (No dark/black circle) -->
+                <div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-28 h-28 rounded-full bg-white/90 backdrop-blur-md p-2 shadow-[0_12px_36px_rgba(3,105,161,0.22)] border border-emeraldEco/25 flex items-center justify-center z-10">
+                  <div class="w-full h-full rounded-full flex flex-col items-center justify-center text-white shadow-inner" style="background: linear-gradient(135deg, #0369A1 0%, #059669 100%);">
+                    <span class="text-xs font-extrabold tracking-widest uppercase">VSIP</span>
+                    <span class="text-xl font-black leading-none">2.0</span>
+                  </div>
+                </div>
+
+                <!-- Pole 1 (Top): Làm việc -->
+                <button type="button" class="eco-pole-btn absolute top-2 left-1/2 -translate-x-1/2 z-20 flex items-center gap-2 px-4 py-2.5 rounded-2xl bg-white border border-sky-200 shadow-md hover:border-[#0369A1] hover:scale-105 transition-all duration-300 cursor-pointer" data-pole="top" data-color="#0369A1">
+                  <span class="w-7 h-7 rounded-lg bg-sky-50 text-[#0369A1] flex items-center justify-center">
+                    <svg viewBox="0 0 24 24" class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="7" width="20" height="14" rx="2"></rect><path d="M16 7V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v2"></path></svg>
+                  </span>
+                  <span class="text-xs sm:text-sm font-extrabold text-slateDeep whitespace-nowrap">Làm việc</span>
+                </button>
+
+                <!-- Pole 2 (Right): Sinh sống -->
+                <button type="button" class="eco-pole-btn absolute right-1 top-1/2 -translate-y-1/2 z-20 flex items-center gap-2 px-4 py-2.5 rounded-2xl bg-white border border-emerald-200 shadow-md hover:border-[#059669] hover:scale-105 transition-all duration-300 cursor-pointer" data-pole="right" data-color="#059669">
+                  <span class="w-7 h-7 rounded-lg bg-emerald-50 text-[#059669] flex items-center justify-center">
+                    <svg viewBox="0 0 24 24" class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="m3 9 9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path><polyline points="9 22 9 12 15 12 15 22"></polyline></svg>
+                  </span>
+                  <span class="text-xs sm:text-sm font-extrabold text-slateDeep whitespace-nowrap">Sinh sống</span>
+                </button>
+
+                <!-- Pole 3 (Bottom): Học tập -->
+                <button type="button" class="eco-pole-btn absolute bottom-2 left-1/2 -translate-x-1/2 z-20 flex items-center gap-2 px-4 py-2.5 rounded-2xl bg-white border border-sky-200 shadow-md hover:border-[#0284C7] hover:scale-105 transition-all duration-300 cursor-pointer" data-pole="bottom" data-color="#0284C7">
+                  <span class="w-7 h-7 rounded-lg bg-sky-50 text-[#0284C7] flex items-center justify-center">
+                    <svg viewBox="0 0 24 24" class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 10v6M2 10l10-5 10 5-10 5z"></path><path d="M6 12v5c3 3 9 3 12 0v-5"></path></svg>
+                  </span>
+                  <span class="text-xs sm:text-sm font-extrabold text-slateDeep whitespace-nowrap">Học tập</span>
+                </button>
+
+                <!-- Pole 4 (Left): Giải trí -->
+                <button type="button" class="eco-pole-btn absolute left-1 top-1/2 -translate-y-1/2 z-20 flex items-center gap-2 px-4 py-2.5 rounded-2xl bg-white border border-amber-200 shadow-md hover:border-[#D97706] hover:scale-105 transition-all duration-300 cursor-pointer" data-pole="left" data-color="#D97706">
+                  <span class="w-7 h-7 rounded-lg bg-amber-50 text-[#D97706] flex items-center justify-center">
+                    <svg viewBox="0 0 24 24" class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"></circle><path d="M8 14s1.5 2 4 2 4-2 4-2"></path><line x1="9" y1="9" x2="9.01" y2="9"></line><line x1="15" y1="9" x2="15.01" y2="9"></line></svg>
+                  </span>
+                  <span class="text-xs sm:text-sm font-extrabold text-slateDeep whitespace-nowrap">Giải trí</span>
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- =================================================================== -->
+    <!-- PHÂN ĐOẠN 6: TRÍCH DẪN THỦ TƯỚNG SINGAPORE & 5 DỰ ÁN SẮP TRIỂN KHAI -->
+    <!-- =================================================================== -->
+    <section id="sec-future" class="relative py-20 lg:py-28 bg-alabaster border-t border-slate-200/80 overflow-hidden">
+      <div class="max-w-7xl mx-auto px-5 sm:px-8 lg:px-14 relative z-10 space-y-16">
+
+        <!-- Top: PM Lawrence Wong Quote Card -->
+        <div class="relative rounded-3xl border border-emerald-400/30 shadow-xl overflow-hidden" style="background: linear-gradient(135deg, #059669 0%, #047857 52%, #0369A1 100%);">
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-center p-7 sm:p-10 lg:p-12">
+            <div class="lg:col-span-7 space-y-5">
+              <div class="inline-flex items-center justify-center w-11 h-11 rounded-xl bg-white/15 border border-white/25 text-white" aria-hidden="true">
+                <svg viewBox="0 0 24 24" class="w-5 h-5" fill="currentColor">
+                  <path d="M10 7H6a2 2 0 0 0-2 2v4a2 2 0 0 0 2 2h2v2a2 2 0 0 1-2 2H5v2h1a4 4 0 0 0 4-4V7Zm10 0h-4a2 2 0 0 0-2 2v4a2 2 0 0 0 2 2h2v2a2 2 0 0 1-2 2h-1v2h1a4 4 0 0 0 4-4V7Z"></path>
+                </svg>
+              </div>
+              <blockquote class="font-serif text-lg sm:text-2xl lg:text-[1.55rem] leading-[1.65] text-white">
+                <span class="font-semibold text-white not-italic">Thủ tướng Singapore Lawrence Wong:</span>
+                <span class="italic text-white/95">
+                  VSIP 2.0 mở rộng mạng lưới, tập trung nâng cao chất lượng đầu tư, phát triển hạ tầng thông minh, kết nối dữ liệu và đô thị bền vững. Đặc biệt, việc Becamex và Sembcorp thành lập Trung tâm Nghiên cứu Sản xuất Tiên tiến Việt Nam thúc đẩy ứng dụng công nghệ cao, tăng cường kết nối hệ sinh thái nghiên cứu và đổi mới sáng tạo song phương.
+                </span>
+              </blockquote>
+            </div>
+
+            <!-- Single Photo -->
+            <div class="lg:col-span-5">
+              <div class="rounded-2xl overflow-hidden border-2 border-white/30 shadow-2xl aspect-[4/3] bg-white/10">
+                <img src="/assets/aistudio/Th__t__ng_Singapore_Lawrence_Wong_ph_t_bi_u_t_i_l__k__ni_m_30_n_m_th_nh_l_p_VSIP_85fb8f48.jpg" alt="Thủ tướng Singapore Lawrence Wong" class="w-full h-full object-cover object-center hover:scale-105 transition-transform duration-700">
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Bottom: 5 Upcoming Roadmap Cards (No sequence numbers, distinctive tinted gradient backgrounds) -->
+        <div class="space-y-8">
+          <div class="flex items-center gap-3">
+            <span class="w-1.5 h-7 rounded-full bg-gradient-to-b from-[#0369A1] to-[#059669]" aria-hidden="true"></span>
+            <h2 class="text-2xl sm:text-3xl font-extrabold text-slateDeep tracking-tight">
+              Một số khu công nghiệp VSIP sắp triển khai:
+            </h2>
+          </div>
+
+          <div class="roadmap-grid grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-4 relative z-10">
+            <!-- Card 1: Vĩnh Lập -->
+            <div class="roadmap-card group relative rounded-2xl overflow-hidden border border-[#0369A1]/25 hover:border-[#0369A1] p-5 shadow-sm hover:shadow-[0_14px_30px_-10px_rgba(3,105,161,0.22)] transition-all duration-300 hover:-translate-y-1 flex flex-col gap-4" style="background: linear-gradient(145deg, #E0F2FE 0%, #F0F9FF 55%, #FFFFFF 100%);">
+              <div class="absolute top-0 left-0 right-0 h-1 bg-gradient-to-r from-[#0369A1] to-[#38BDF8]" aria-hidden="true"></div>
+              <div class="w-10 h-10 rounded-xl bg-white/90 border border-[#0369A1]/20 text-[#0369A1] shadow-sm flex items-center justify-center group-hover:bg-[#0369A1] group-hover:text-white transition-colors" aria-hidden="true">
+                <svg viewBox="0 0 24 24" class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+              </div>
+              <p class="text-sm sm:text-base font-bold text-slateDeep leading-snug">
+                Khu công nghiệp Vĩnh Lập (VSIP IV Bình Dương, TPHCM).
+              </p>
+            </div>
+
+            <!-- Card 2: Hà Nam -->
+            <div class="roadmap-card group relative rounded-2xl overflow-hidden border border-[#059669]/25 hover:border-[#059669] p-5 shadow-sm hover:shadow-[0_14px_30px_-10px_rgba(5,150,105,0.22)] transition-all duration-300 hover:-translate-y-1 flex flex-col gap-4" style="background: linear-gradient(145deg, #D1FAE5 0%, #ECFDF5 55%, #FFFFFF 100%);">
+              <div class="absolute top-0 left-0 right-0 h-1 bg-gradient-to-r from-[#059669] to-[#34D399]" aria-hidden="true"></div>
+              <div class="w-10 h-10 rounded-xl bg-white/90 border border-[#059669]/20 text-[#059669] shadow-sm flex items-center justify-center group-hover:bg-[#059669] group-hover:text-white transition-colors" aria-hidden="true">
+                <svg viewBox="0 0 24 24" class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+              </div>
+              <p class="text-sm sm:text-base font-bold text-slateDeep leading-snug">
+                Khu công nghệ cao Hà Nam (VSIP Hà Nam, tỉnh Ninh Bình).
+              </p>
+            </div>
+
+            <!-- Card 3: Tiên Lãng 2 -->
+            <div class="roadmap-card group relative rounded-2xl overflow-hidden border border-[#0D9488]/25 hover:border-[#0D9488] p-5 shadow-sm hover:shadow-[0_14px_30px_-10px_rgba(13,148,136,0.22)] transition-all duration-300 hover:-translate-y-1 flex flex-col gap-4" style="background: linear-gradient(145deg, #CCFBF1 0%, #F0FDFA 55%, #FFFFFF 100%);">
+              <div class="absolute top-0 left-0 right-0 h-1 bg-gradient-to-r from-[#0D9488] to-[#2DD4BF]" aria-hidden="true"></div>
+              <div class="w-10 h-10 rounded-xl bg-white/90 border border-[#0D9488]/20 text-[#0D9488] shadow-sm flex items-center justify-center group-hover:bg-[#0D9488] group-hover:text-white transition-colors" aria-hidden="true">
+                <svg viewBox="0 0 24 24" class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+              </div>
+              <p class="text-sm sm:text-base font-bold text-slateDeep leading-snug">
+                Khu công nghiệp Tiên Lãng 2 (VSIP II Hải Phòng, TP Hải Phòng).
+              </p>
+            </div>
+
+            <!-- Card 4: Thọ Lộc Giai đoạn 2 -->
+            <div class="roadmap-card group relative rounded-2xl overflow-hidden border border-[#0284C7]/25 hover:border-[#0284C7] p-5 shadow-sm hover:shadow-[0_14px_30px_-10px_rgba(2,132,199,0.22)] transition-all duration-300 hover:-translate-y-1 flex flex-col gap-4" style="background: linear-gradient(145deg, #DBEAFE 0%, #EFF6FF 55%, #FFFFFF 100%);">
+              <div class="absolute top-0 left-0 right-0 h-1 bg-gradient-to-r from-[#0284C7] to-[#60A5FA]" aria-hidden="true"></div>
+              <div class="w-10 h-10 rounded-xl bg-white/90 border border-[#0284C7]/20 text-[#0284C7] shadow-sm flex items-center justify-center group-hover:bg-[#0284C7] group-hover:text-white transition-colors" aria-hidden="true">
+                <svg viewBox="0 0 24 24" class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+              </div>
+              <p class="text-sm sm:text-base font-bold text-slateDeep leading-snug">
+                Khu công nghiệp Thọ Lộc Giai đoạn 2 (VSIP IV Nghệ An, tỉnh Nghệ An).
+              </p>
+            </div>
+
+            <!-- Card 5: VSIP Huế -->
+            <div class="roadmap-card group relative rounded-2xl overflow-hidden border border-[#D97706]/25 hover:border-[#D97706] p-5 shadow-sm hover:shadow-[0_14px_30px_-10px_rgba(217,119,6,0.22)] transition-all duration-300 hover:-translate-y-1 flex flex-col gap-4" style="background: linear-gradient(145deg, #FEF3C7 0%, #FFFBEB 55%, #FFFFFF 100%);">
+              <div class="absolute top-0 left-0 right-0 h-1 bg-gradient-to-r from-[#D97706] to-[#FBBF24]" aria-hidden="true"></div>
+              <div class="w-10 h-10 rounded-xl bg-white/90 border border-[#D97706]/20 text-[#D97706] shadow-sm flex items-center justify-center group-hover:bg-[#D97706] group-hover:text-white transition-colors" aria-hidden="true">
+                <svg viewBox="0 0 24 24" class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+              </div>
+              <p class="text-sm sm:text-base font-bold text-slateDeep leading-snug">
+                Khu công nghiệp VSIP Huế (TP Huế).
+              </p>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- =================================================================== -->
+    <!-- PHÂN ĐOẠN 7: KẾT BÀI — TẦM NHÌN 2045 & TÁC GIẢ                      -->
+    <!-- =================================================================== -->
+    <footer id="sec-2045" class="relative py-24 lg:py-36 overflow-hidden border-t border-amber-200/60" style="background: linear-gradient(155deg, #FFFFFF 0%, #FEF3C7 52%, #E0F2FE 100%);">
+      <!-- Oversized Watermark "2045" -->
+      <div class="watermark-parallax absolute bottom-6 inset-x-0 text-center text-[clamp(72px,22vw,300px)] watermark-stroke-amber opacity-70 pointer-events-none select-none" data-speed="30" aria-hidden="true">
+        2045
+      </div>
+
+      <div class="max-w-6xl mx-auto px-5 sm:px-8 lg:px-14 relative z-10 text-center">
+        <!-- 3-Photo Horizontal Strip (Always visible) -->
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-5 mb-14">
+          <div class="rounded-2xl overflow-hidden border-2 border-white shadow-lg aspect-[4/3] bg-white">
+            <img src="/assets/aistudio/Th__t__ng_Singapore_Lawrence_Wong_ph_t_bi_u_t_i_h_i_ngh__th__ng_ni_n_gi_a_hai_Ch_nh_ph__b0e71a18.jpg" alt="Lãnh đạo Việt Nam và Singapore" class="w-full h-full object-cover object-center hover:scale-105 transition-transform duration-700">
+          </div>
+          <div class="rounded-2xl overflow-hidden border-2 border-white shadow-lg aspect-[4/3] bg-white">
+            <img src="/assets/aistudio/Th__t__ng_L__Minh_H_ng_v__Th__t__ng_Singapore_Lawrence_Wong_d__l__k__ni_m_30_n_m_th_nh_l_p_VSIP_3e1bc7da.jpg" alt="Lãnh đạo Việt Nam và Singapore tại sự kiện" class="w-full h-full object-cover object-center hover:scale-105 transition-transform duration-700">
+          </div>
+          <div class="rounded-2xl overflow-hidden border-2 border-white shadow-lg aspect-[4/3] bg-white">
+            <img src="public/assets/aistudio/Th__t__ng_L__Minh_H_ng_ph_t_bi_u_t_i_h_i_ngh__th__ng_ni_n_l_n_th__ba_gi_a_hai_Ch_nh_ph__f93e660c.jpg" alt="Lễ kỷ niệm 30 năm VSIP" class="w-full h-full object-cover object-center hover:scale-105 transition-transform duration-700">
+          </div>
+        </div>
+
+        <div class="max-w-4xl mx-auto">
+          <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-white/90 border border-amberSolar/30 text-amberSolar text-xs font-extrabold uppercase tracking-widest mb-8 shadow-sm">
+            <span>Tầm nhìn 2045</span>
+          </div>
+
+          <p class="text-xl sm:text-2xl lg:text-3xl font-bold text-slateDeep leading-relaxed text-balance mb-12">
+            Thủ tướng Lawrence Wong bày tỏ tin tưởng <span class="text-[#059669] font-extrabold">mô hình VSIP 2.0</span> sẽ đóng góp tích cực vào mục tiêu <span class="text-[#0369A1] font-extrabold">tăng trưởng kinh tế hai con số</span> của Việt Nam trong những năm tới, hướng đến trở thành <span class="text-[#D97706] font-extrabold">quốc gia phát triển, có thu nhập cao</span> vào <span class="bg-gradient-to-r from-[#0369A1] to-[#059669] bg-clip-text text-transparent font-extrabold">năm 2045</span>.
+          </p>
+        </div>
+      </div>
+    </footer>
+
+  </main>
+
+  <!-- =================================================================== -->
+  <!-- JAVASCRIPT: GSAP SCROLLYTELLING, COUNTERS, MAP & FDI CHART          -->
+  <!-- =================================================================== -->
+  <script>
+    (function () {
+      // Initialize Lucide Icons
+      if (window.lucide) {
+        window.lucide.createIcons();
+      }
+
+      gsap.registerPlugin(ScrollTrigger);
+
+      // 3. Hero "30" Zoom-Fade on Scroll Down
+      gsap.to('#hero-30-wrap', {
+        scale: 1.14,
+        opacity: 0.25,
+        ease: 'none',
+        scrollTrigger: {
+          trigger: '#sec-hero',
+          start: 'top top',
+          end: 'bottom top',
+          scrub: true
+        }
+      });
+
+      // 3b. Sapo Section Vertical Parallax (background slides up as user scrolls down)
+      const sapoBg = document.getElementById('sapo-parallax-bg');
+      if (sapoBg) {
+        gsap.fromTo(sapoBg,
+          { yPercent: 14 },
+          {
+            yPercent: -18,
+            ease: 'none',
+            scrollTrigger: {
+              trigger: '#sec-sapo',
+              start: 'top bottom',
+              end: 'bottom top',
+              scrub: true
+            }
+          }
+        );
+      }
+
+      // 4. Oversized Watermarks Horizontal Parallax
+      document.querySelectorAll('.watermark-parallax').forEach((el) => {
+        const speed = parseFloat(el.dataset.speed || '-100');
+        gsap.to(el, {
+          x: speed,
+          ease: 'none',
+          scrollTrigger: {
+            trigger: el.parentElement,
+            start: 'top bottom',
+            end: 'bottom top',
+            scrub: true
+          }
+        });
+      });
+
+      // 5. Generic Self-Drawing SVG Paths on Scroll
+      document.querySelectorAll('.svg-draw-on-scroll').forEach((path) => {
+        const length = path.getTotalLength ? path.getTotalLength() : 200;
+        path.style.strokeDasharray = length;
+        path.style.strokeDashoffset = length;
+        gsap.to(path, {
+          strokeDashoffset: 0,
+          duration: 1.2,
+          ease: 'power2.out',
+          scrollTrigger: {
+            trigger: path,
+            start: 'top 85%',
+            once: true
+          }
+        });
+      });
+
+      // 6. Section 2: Bento Grid Stagger & Number Counter-Up
+      gsap.from('.bento-card', {
+        y: 32,
+        opacity: 0,
+        duration: 0.7,
+        stagger: 0.12,
+        ease: 'power2.out',
+        scrollTrigger: {
+          trigger: '.bento-grid',
+          start: 'top 82%',
+          once: true
+        }
+      });
+
+      function animateCounter(el) {
+        const target = parseInt(el.dataset.target, 10);
+        const format = el.dataset.format;
+        const obj = { val: 0 };
+        gsap.killTweensOf(el);
+        gsap.to(obj, {
+          val: target,
+          duration: 1.5,
+          ease: 'power2.out',
+          onUpdate: () => {
+            const rounded = Math.round(obj.val);
+            el.textContent = format === 'dot'
+              ? rounded.toString().replace(/\B(?=(\d{3})+(?!\d))/g, '.')
+              : rounded;
+          }
+        });
+      }
+
+      document.querySelectorAll('.counter-num').forEach((el) => {
+        ScrollTrigger.create({
+          trigger: el,
+          start: 'top 90%',
+          once: true,
+          onEnter: () => animateCounter(el)
+        });
+      });
+
+      document.querySelectorAll('.bento-card').forEach((card) => {
+        card.addEventListener('click', () => {
+          card.querySelectorAll('.counter-num').forEach((numEl) => animateCounter(numEl));
+          gsap.fromTo(card, { scale: 0.98 }, { scale: 1, duration: 0.35, ease: 'back.out(2)' });
+        });
+      });
+
+      // 7. Section 3: Quote Text Highlight Reveal
+      const quoteTarget = document.querySelector('.quote-reveal-target');
+      if (quoteTarget) {
+        ScrollTrigger.create({
+          trigger: '#sec-quote-hcmc',
+          start: 'top 65%',
+          end: 'bottom 55%',
+          scrub: true,
+          onUpdate: (self) => {
+            const p = self.progress;
+            quoteTarget.style.opacity = (0.35 + p * 0.65).toFixed(2);
+          }
+        });
+      }
+
+      // 8. Section 4: Tier 1 FDI Bar Chart + Tier 2 Synchronized Sticky Photo Showcase
+      const parkGalleries = {
+        0: {
+          name: 'VSIP 1 Bình Dương',
+          year: '1996',
+          loc: 'TPHCM (Bình Dương)',
+          fdi: '3,8 tỷ USD',
+          images: [
+            '/assets/aistudio/vsip_1_binh_duong_860dc9a1.webp',
+            '/assets/aistudio/vsip_1_binh_duong_1_fdd19e60.webp',
+            '/assets/aistudio/vsip_1_binh_duong_2_8b2a9a9f.webp',
+            '/assets/aistudio/vsip_1_binh_duong_3_dfa151e8.webp',
+            '/assets/aistudio/vsip_1_binh_duong_4_bf14f1e7.webp'
+          ]
+        },
+        1: {
+          name: 'VSIP 2 Bình Dương',
+          year: '2006',
+          loc: 'TPHCM (Bình Dương)',
+          fdi: '6 tỷ USD',
+          images: [
+            '/assets/aistudio/vsip_2_binh_duong_6489360b.webp',
+            '/assets/aistudio/vsip_2_binh_duong_1_cf7ffb4a.webp',
+            '/assets/aistudio/vsip_2_binh_duong_2_af0680a7.webp',
+            '/assets/aistudio/vsip_2_binh_duong_3_1421454d.webp'
+          ]
+        },
+        2: {
+          name: 'VSIP Bắc Ninh 1',
+          year: '2007',
+          loc: 'Bắc Ninh',
+          fdi: '3,1 tỷ USD',
+          images: [
+            '/assets/aistudio/vsip_bac_ninh_1_46b6db22.webp',
+            '/assets/aistudio/vsip_bac_ninh_1_1_ca248185.webp'
+          ]
+        },
+        3: {
+          name: 'VSIP Hải Dương',
+          year: '2015',
+          loc: 'TP Hải Phòng (Hải Dương)',
+          fdi: '540 triệu USD',
+          images: [
+            '/assets/aistudio/VSIP-Hai-Duong-1_e7def42a.webp'
+          ]
+        },
+        4: {
+          name: 'VSIP Bắc Ninh 2',
+          year: '2019',
+          loc: 'Bắc Ninh',
+          fdi: '1,2 tỷ USD',
+          images: [
+            '/assets/aistudio/vsip_bac_ninh_2_2356f39e.webp',
+            '/assets/aistudio/vsip_bac_ninh_2_1_7227fa70.webp'
+          ]
+        },
+        5: {
+          name: 'VSIP Nghệ An 1',
+          year: '2015',
+          loc: 'Nghệ An',
+          fdi: '2,1 tỷ USD',
+          images: [
+            '/assets/aistudio/VSIP-nghe_an_c9b3e3cc.webp',
+            '/assets/aistudio/VSIP-nghe_an_1_792fc95d.webp',
+            '/assets/aistudio/VSIP-nghe_an_2_21bb62c3.webp'
+          ]
+        },
+        6: {
+          name: 'VSIP Quảng Ngãi 1',
+          year: '2012',
+          loc: 'Quảng Ngãi',
+          fdi: '1,4 tỷ USD',
+          images: [
+            '/assets/aistudio/VSIP-I-Quang-Ngai_77d4f0f2.webp',
+            '/assets/aistudio/VSIP-II-Quang-Ngai_d58b881c.webp'
+          ]
+        }
+      };
+
+      const fdiActiveBadge = document.getElementById('fdi-active-badge');
+      const showcaseYear = document.getElementById('showcase-year');
+      const showcaseTitle = document.getElementById('showcase-title');
+      const showcaseLoc = document.getElementById('showcase-loc');
+      const showcaseFdi = document.getElementById('showcase-fdi');
+      const showcaseImg = document.getElementById('showcase-img');
+      const showcasePrev = document.getElementById('showcase-prev');
+      const showcaseNext = document.getElementById('showcase-next');
+      const showcaseCounter = document.getElementById('showcase-counter');
+      const showcaseDots = document.getElementById('showcase-dots');
+
+      let currentParkId = 0;
+      let currentSlideIdx = 0;
+
+      function updateShowcaseSlide(animate = true) {
+        const park = parkGalleries[currentParkId];
+        if (!park || !showcaseImg) return;
+        const imgs = park.images;
+        currentSlideIdx = (currentSlideIdx + imgs.length) % imgs.length;
+
+        const swap = () => {
+          showcaseImg.src = imgs[currentSlideIdx];
+          showcaseImg.alt = park.name;
+          if (animate) {
+            requestAnimationFrame(() => {
+              showcaseImg.style.opacity = '1';
+              showcaseImg.style.transform = 'scale(1)';
+            });
+          }
+        };
+
+        if (animate) {
+          showcaseImg.style.opacity = '0.15';
+          showcaseImg.style.transform = 'scale(1.03)';
+          setTimeout(swap, 140);
+        } else {
+          swap();
+        }
+
+        if (showcaseCounter) {
+          showcaseCounter.textContent = `${currentSlideIdx + 1} / ${imgs.length}`;
+        }
+
+        const hasMulti = imgs.length > 1;
+        if (showcasePrev) showcasePrev.classList.toggle('hidden', !hasMulti);
+        if (showcaseNext) showcaseNext.classList.toggle('hidden', !hasMulti);
+        if (showcaseDots) {
+          showcaseDots.classList.toggle('hidden', !hasMulti);
+          showcaseDots.innerHTML = hasMulti
+            ? imgs.map((_, i) => `<button type="button" class="w-2.5 h-2.5 rounded-full transition-all ${i === currentSlideIdx ? 'bg-emeraldEco scale-110' : 'bg-slate-300 hover:bg-slate-400'}" data-slide-dot="${i}" aria-label="Ảnh ${i + 1}"></button>`).join('')
+            : '';
+        }
+      }
+
+      function activatePark(parkId, animateShowcase = true) {
+        const park = parkGalleries[parkId];
+        if (!park) return;
+
+        const parkChanged = currentParkId !== parkId;
+        currentParkId = parkId;
+        if (parkChanged) currentSlideIdx = 0;
+
+        // Highlight active project card
+        document.querySelectorAll('.project-card').forEach((card) => {
+          card.classList.toggle('is-active', parseInt(card.dataset.parkId, 10) === parkId);
+        });
+
+        // Highlight the active FDI chart column and label
+        document.querySelectorAll('.fdi-col-btn').forEach((btn) => {
+          const isMatch = parseInt(btn.dataset.parkId, 10) === parkId;
+          btn.classList.toggle('is-col-active', isMatch);
+          const name = btn.querySelector('.fdi-col-name');
+          if (name) {
+            name.classList.toggle('text-slateDeep', isMatch);
+            name.classList.toggle('text-slate-600', !isMatch);
+          }
+        });
+
+        if (fdiActiveBadge) fdiActiveBadge.textContent = `${park.name} • ${park.fdi}`;
+        if (showcaseYear) showcaseYear.textContent = park.year;
+        if (showcaseTitle) showcaseTitle.textContent = park.name;
+        if (showcaseLoc) showcaseLoc.textContent = park.loc;
+        if (showcaseFdi) showcaseFdi.textContent = park.fdi;
+
+        if (parkChanged || !animateShowcase) {
+          updateShowcaseSlide(animateShowcase);
+        }
+      }
+
+      // Initialize Showcase & FDI Chart on Load / Scroll
+      activatePark(0, false);
+
+      // Animate FDI Chart Columns growing upward when scrolled into view
+      ScrollTrigger.create({
+        trigger: '#fdi-chart-card',
+        start: 'top 82%',
+        once: true,
+        onEnter: () => {
+          document.querySelectorAll('.fdi-col-btn').forEach((btn, idx) => {
+            const bar = btn.querySelector('.fdi-col-bar');
+            if (bar) {
+              gsap.from(bar, {
+                scaleY: 0,
+                duration: 0.75,
+                delay: idx * 0.05,
+                ease: 'power2.out'
+              });
+            }
+          });
+        }
+      });
+
+      // Click on FDI Chart Column -> Smooth scroll to matching Project Card
+      document.querySelectorAll('.fdi-col-btn').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const pid = parseInt(btn.dataset.parkId, 10);
+          activatePark(pid, true);
+          const targetCard = document.querySelector(`.project-card[data-park-id="${pid}"]`);
+          if (targetCard) {
+            targetCard.scrollIntoView({ behavior: 'smooth', block: 'center' });
+          }
+        });
+      });
+
+      // Sticky Showcase Slider Controls
+      if (showcasePrev) {
+        showcasePrev.addEventListener('click', (e) => {
+          e.stopPropagation();
+          currentSlideIdx -= 1;
+          updateShowcaseSlide(true);
+        });
+      }
+      if (showcaseNext) {
+        showcaseNext.addEventListener('click', (e) => {
+          e.stopPropagation();
+          currentSlideIdx += 1;
+          updateShowcaseSlide(true);
+        });
+      }
+      if (showcaseDots) {
+        showcaseDots.addEventListener('click', (e) => {
+          const dot = e.target.closest('[data-slide-dot]');
+          if (dot) {
+            e.stopPropagation();
+            currentSlideIdx = parseInt(dot.dataset.slideDot, 10);
+            updateShowcaseSlide(true);
+          }
+        });
+      }
+
+      // Animate Occupancy Rings & Sync Park Showcase on Scroll + Click
+      document.querySelectorAll('.project-card').forEach((card) => {
+        const ring = card.querySelector('.occupancy-ring');
+        const percent = parseFloat(card.dataset.fill || '100');
+        const circumference = 251.2;
+        const targetOffset = circumference * (1 - percent / 100);
+        const pid = parseInt(card.dataset.parkId, 10);
+
+        ScrollTrigger.create({
+          trigger: card,
+          start: 'top 78%',
+          once: true,
+          onEnter: () => {
+            if (ring) {
+              gsap.to(ring, {
+                strokeDashoffset: targetOffset,
+                duration: 1.25,
+                ease: 'power2.out'
+              });
+            }
+          }
+        });
+
+        ScrollTrigger.create({
+          trigger: card,
+          start: 'top 52%',
+          end: 'bottom 48%',
+          onEnter: () => activatePark(pid, true),
+          onEnterBack: () => activatePark(pid, true)
+        });
+
+        card.addEventListener('click', () => {
+          activatePark(pid, true);
+        });
+      });
+
+      // 9. Section 5: Isometric Layered Reveal, 3-Mode Layer Toggle & 4-Pole Orbital Hub
+      gsap.from('.iso-layer', {
+        y: 18,
+        duration: 0.75,
+        stagger: 0.15,
+        ease: 'power2.out',
+        scrollTrigger: {
+          trigger: '#isometric-eco-svg',
+          start: 'top 85%',
+          once: true
+        }
+      });
+
+      const isoLayerEco = document.getElementById('iso-layer-eco');
+      const isoLayerDigital = document.getElementById('iso-layer-digital');
+      document.querySelectorAll('.iso-mode-btn').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const mode = btn.dataset.isoMode;
+          document.querySelectorAll('.iso-mode-btn').forEach((b) => {
+            const isSel = b === btn;
+            b.classList.toggle('bg-[#0369A1]', isSel && mode !== 'eco');
+            b.classList.toggle('bg-[#059669]', isSel && mode === 'eco');
+            b.classList.toggle('text-white', isSel);
+            b.classList.toggle('shadow-sm', isSel);
+            b.classList.toggle('bg-slate-100', !isSel);
+            b.classList.toggle('text-slate-600', !isSel);
+          });
+          if (isoLayerEco && isoLayerDigital) {
+            if (mode === 'all') {
+              isoLayerEco.style.opacity = '1';
+              isoLayerDigital.style.opacity = '1';
+            } else if (mode === 'digital') {
+              isoLayerDigital.style.opacity = '1';
+              isoLayerEco.style.opacity = '0.22';
+            } else if (mode === 'eco') {
+              isoLayerEco.style.opacity = '1';
+              isoLayerDigital.style.opacity = '0.22';
+            }
+          }
+        });
+      });
+
+      // 4-Pole Orbital Hub Interactive Connector Glow
+      document.querySelectorAll('.eco-pole-btn').forEach((poleBtn) => {
+        const pole = poleBtn.dataset.pole;
+        const color = poleBtn.dataset.color || '#0369A1';
+        const line = document.getElementById(`eco-line-${pole}`);
+        const activatePole = (on) => {
+          if (line) {
+            line.setAttribute('stroke', on ? color : '#CBD5E1');
+            line.setAttribute('stroke-width', on ? '3.5' : '2');
+          }
+        };
+        poleBtn.addEventListener('mouseenter', () => activatePole(true));
+        poleBtn.addEventListener('mouseleave', () => activatePole(false));
+        poleBtn.addEventListener('click', () => {
+          document.querySelectorAll('.eco-pole-btn').forEach((b) => {
+            const l = document.getElementById(`eco-line-${b.dataset.pole}`);
+            if (l) {
+              l.setAttribute('stroke', '#CBD5E1');
+              l.setAttribute('stroke-width', '2');
+            }
+          });
+          activatePole(true);
+        });
+      });
+
+      // 10. Section 6: Roadmap Cards Subtle Motion
+      gsap.from('.roadmap-card', {
+        y: 14,
+        duration: 0.6,
+        stagger: 0.1,
+        ease: 'power2.out',
+        scrollTrigger: {
+          trigger: '.roadmap-grid',
+          start: 'top 85%',
+          once: true
+        }
+      });
+
+      // 11. Section 7: 2045 (Static background watermark, no animated line)
+
+      // 12. Clip-path Photo Reveal on Scroll
+      document.querySelectorAll('.clip-reveal').forEach((el) => {
+        ScrollTrigger.create({
+          trigger: el,
+          start: 'top 86%',
+          once: true,
+          onEnter: () => el.classList.add('is-revealed')
+        });
+      });
+
+      // 13. Mini Photo Sliders inside Park Cards
+      document.querySelectorAll('[data-slider]').forEach((slider) => {
+        const track = slider.querySelector('.slider-track');
+        const slides = track ? track.children : [];
+        const prevBtn = slider.querySelector('.slider-prev');
+        const nextBtn = slider.querySelector('.slider-next');
+        const dotsWrap = slider.querySelector('.slider-dots');
+        if (!track || slides.length === 0) return;
+
+        let idx = 0;
+        if (dotsWrap) {
+          dotsWrap.innerHTML = Array.from(slides).map((_, i) =>
+            `<button type="button" class="w-2 h-2 rounded-full transition-colors ${i === 0 ? 'bg-emeraldEco' : 'bg-slate-300'}" data-dot="${i}" aria-label="Ảnh ${i + 1}"></button>`
+          ).join('');
+        }
+
+        function goTo(n) {
+          idx = (n + slides.length) % slides.length;
+          track.style.transform = `translateX(-${idx * 100}%)`;
+          if (dotsWrap) {
+            Array.from(dotsWrap.children).forEach((d, i) => {
+              d.classList.toggle('bg-emeraldEco', i === idx);
+              d.classList.toggle('bg-slate-300', i !== idx);
+            });
+          }
+        }
+
+        if (prevBtn) prevBtn.addEventListener('click', () => goTo(idx - 1));
+        if (nextBtn) nextBtn.addEventListener('click', () => goTo(idx + 1));
+        if (dotsWrap) {
+          dotsWrap.addEventListener('click', (e) => {
+            const btn = e.target.closest('[data-dot]');
+            if (btn) goTo(parseInt(btn.dataset.dot, 10));
+          });
+        }
+      });
+
+    })();
+  </script>
+
+
+</body></html>

@@ -1,0 +1,6 @@
+{
+  "name": "30 năm, VSIP kiến tạo hệ sinh thái đô thị công nghiệp xanh, thông minh",
+  "description": "Năm 1996, Liên doanh khu công nghiệp Việt Nam - Singapore (VSIP) ra đời từ ý tưởng, chỉ đạo của Chính phủ hai nước. Sau 30 năm hợp tác phát triển, mô hình khu công nghiệp VSIP đã được nhân rộng ra 19 tỉnh, thành phố, với 31 dự án, thu hút hơn 32 tỷ USD vốn đầu tư.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
